@@ -1,0 +1,101 @@
+assembly hypothesis and residual duplication screen
+started 2026-12-01 11:39:38
+
+=========================================================
+1. REPLICATE-PAIR TEST
+
+removed runs to account for: 91
+
+removed runs with a same-age retained partner in the same cohort: 91 of 91
+of those, accession distance to the nearest such partner:
+   distance 1 (immediately adjacent)  25
+   distance 2 to 5                    20
+   distance 6 to 50                   44
+   distance above 50                  2
+   median distance                    6
+
+by cohort:
+   ANTARCTIC_19274    23 removed, 23 paired, median accession distance 19
+   JAPAN_17623        32 removed, 32 paired, median accession distance 8
+   USA_27304           2 removed,  2 paired, median accession distance 54
+   USA_48040          34 removed, 34 paired, median accession distance 1
+
+GATE: every removed run pairs to a retained run at the same age; the replicate reading holds
+
+=========================================================
+2. RESIDUAL DUPLICATION SCREEN ON THE 993 ANALYSED PARTICIPANTS
+
+          cohort runs distinct_ages excess
+     JAPAN_17623  108            20     88
+        LEE17_CN  127            51     76
+ NETHERLAN_46654   73            26     47
+ SOUTHKORE_13236   65            30     35
+    RELVAS_SPAIN   45            20     25
+     CHINA_41273   36            12     24
+       USA_74379   91            73     18
+     SOHAIL19_QA   32            17     15
+      ZHU20_CN_2   20             6     14
+     JAPAN_10651   31            18     13
+       USA_27304   23            12     11
+  CHAUDHARI20_IN   30            20     10
+   LINDHEIM16_EU   20            11      9
+    TAIWAN_39064   27            19      8
+       USA_48040   22            15      7
+       TIAN17_US   20            13      7
+       WANG20_CN   20            13      7
+     INDIA_36346   16             9      7
+        ZHU20_CN   14             7      7
+  PORTUGAL_74247   22            16      6
+       WANG16_CN   18            13      5
+       USA_39492   47            44      3
+       CHEN18_US   18            15      3
+ ANTARCTIC_19274   12            10      2
+  KUMPITSCH20_EU   10             9      1
+     JAPAN_11746    5             4      1
+     HIJAZI20_EU   13            13      0
+     CHINA_43872    9             9      0
+       USA_29169    9             9      0
+       USA_30897    8             8      0
+     SPAIN_83278    2             2      0
+
+cohorts where runs exceed distinct ages: 26 of 31
+total excess runs over distinct ages: 449
+
+  A shared age is not a shared participant, so this is a screen. In a
+  cohort of 100 adults spanning 40 years, repeated ages are expected. The
+  signal to worry about is a small cohort with many fewer distinct ages
+  than runs, which is what repeated sampling looks like.
+
+  small cohorts with an excess of two or more, worth the audit's
+  correlation-plus-archive test again:
+          cohort runs distinct_ages excess
+     CHINA_41273   36            12     24
+     SOHAIL19_QA   32            17     15
+      ZHU20_CN_2   20             6     14
+     JAPAN_10651   31            18     13
+       USA_27304   23            12     11
+  CHAUDHARI20_IN   30            20     10
+   LINDHEIM16_EU   20            11      9
+    TAIWAN_39064   27            19      8
+       USA_48040   22            15      7
+       TIAN17_US   20            13      7
+       WANG20_CN   20            13      7
+     INDIA_36346   16             9      7
+        ZHU20_CN   14             7      7
+  PORTUGAL_74247   22            16      6
+       WANG16_CN   18            13      5
+       CHEN18_US   18            15      3
+ ANTARCTIC_19274   12            10      2
+
+=========================================================
+3. THE TWO COLLAPSES, SIDE BY SIDE
+
+  at analysis-set assembly, undocumented   91 runs
+  at the independence audit, reported      102 runs
+
+  The manuscript reports the second as a finding and does not mention the
+  first. If gate 1 passed, both are run-level collapses and the Methods
+  must say so, distinguishing runs per sample from samples per participant.
+
+elapsed 0.02 minutes
+wrote assembly_hypothesis_report.txt

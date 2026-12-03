@@ -1,0 +1,1096 @@
+run_accession	group	cohort_id	region	route	bact_depth	class	label	age	sex	status	condition	health_evidence	grade
+SRR6311992	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	100866	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6311993	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	94470	train		24	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6311994	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	75022	train		28	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6311995	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	87316	train		51	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6311996	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	61255	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6311997	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	85733	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6311998	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	72123	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6311999	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	109158	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6312000	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	63236	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6312004	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	51717	train		39	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6312005	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	66553	train		55	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6312010	ANTARCTIC_19274__paired__V4	ANTARCTIC_19274	V4	single	71122	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849530	CHAUDHARI20_IN__merged__V3-V4	CHAUDHARI20_IN	V3-V4	merged	128686	train		40	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849531	CHAUDHARI20_IN__merged__V3-V4	CHAUDHARI20_IN	V3-V4	merged	109749	train		29	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849552	CHAUDHARI20_IN__merged__V3-V4	CHAUDHARI20_IN	V3-V4	merged	104159	train		30	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849555	CHAUDHARI20_IN__merged__V3-V4	CHAUDHARI20_IN	V3-V4	merged	198474	train		50	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849557	CHAUDHARI20_IN__merged__V3-V4	CHAUDHARI20_IN	V3-V4	merged	139534	train		55	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849566	CHAUDHARI20_IN__merged__V3-V4	CHAUDHARI20_IN	V3-V4	merged	175013	train		40	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849528	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	70786	train		70	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849532	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	173876	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849536	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	157399	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849538	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	151099	train		50	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849539	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	321076	train		56	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849543	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	172057	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849545	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	225553	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849546	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	134420	train		60	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849547	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	194938	train		68	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849550	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	186733	train		35	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849553	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	271609	train		25	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849554	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	157866	train		58	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849556	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	60481	train		62	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849561	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	129201	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849563	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	153279	train		25	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849565	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	224637	train		60	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849567	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	222563	train		52	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849568	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	243136	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849570	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	190182	train		58	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849572	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	298409	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849573	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	182822	train		29	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849578	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	309362	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849579	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	349474	train		36	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR6849580	CHAUDHARI20_IN__paired__V3-V4	CHAUDHARI20_IN	V3-V4	single	104855	train		40	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR3503178	CHEN18_US__single__V4	CHEN18_US	V4	single	17234	train		58	female	healthy		Diseased=n	A
+SRR3503195	CHEN18_US__single__V4	CHEN18_US	V4	single	28474	train		29	male	healthy		Diseased=n	A
+SRR3503227	CHEN18_US__single__V4	CHEN18_US	V4	single	25367	train		26	male	healthy		Diseased=n	A
+SRR3503232	CHEN18_US__single__V4	CHEN18_US	V4	single	22876	train		24	male	healthy		Diseased=n	A
+SRR3503237	CHEN18_US__single__V4	CHEN18_US	V4	single	18640	train		40	male	healthy		Diseased=n	A
+SRR3503239	CHEN18_US__single__V4	CHEN18_US	V4	single	33643	train		24	male	healthy		Diseased=n	A
+SRR3503242	CHEN18_US__single__V4	CHEN18_US	V4	single	33962	train		24	male	healthy		Diseased=n	A
+SRR3503249	CHEN18_US__single__V4	CHEN18_US	V4	single	36983	train		25	male	healthy		Diseased=n	A
+SRR3503252	CHEN18_US__single__V4	CHEN18_US	V4	single	39906	train		55	male	healthy		Diseased=n	A
+SRR3503271	CHEN18_US__single__V4	CHEN18_US	V4	single	20710	train		28	female	healthy		Diseased=n	A
+SRR3503274	CHEN18_US__single__V4	CHEN18_US	V4	single	31090	train		23	male	healthy		Diseased=n	A
+SRR3503286	CHEN18_US__single__V4	CHEN18_US	V4	single	37089	train		24	female	healthy		Diseased=n	A
+SRR3503289	CHEN18_US__single__V4	CHEN18_US	V4	single	30218	train		30	female	healthy		Diseased=n	A
+SRR3503407	CHEN18_US__single__V4	CHEN18_US	V4	single	27637	train		38	male	healthy		Diseased=n	A
+SRR3503414	CHEN18_US__single__V4	CHEN18_US	V4	single	21621	train		21	male	healthy		Diseased=n	A
+SRR3503417	CHEN18_US__single__V4	CHEN18_US	V4	single	23211	train		19	male	healthy		Diseased=n	A
+SRR3503421	CHEN18_US__single__V4	CHEN18_US	V4	single	33482	train		79	female	healthy		Diseased=n	A
+SRR3503426	CHEN18_US__single__V4	CHEN18_US	V4	single	20212	train		31	female	healthy		Diseased=n	A
+SRR19349377	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	58040	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349378	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	55722	train		39	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349379	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	54634	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349380	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	54359	train		45	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349381	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	50769	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349382	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	53660	train		44	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349383	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	50578	train		43	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349384	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	50573	train		42	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349385	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	49830	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349386	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	52691	train		39	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349387	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	52572	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349388	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	56151	train		45	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349389	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	50737	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349390	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	52754	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349391	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	57989	train		44	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349392	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	52961	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349393	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	49869	train		30	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349394	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	57494	train		28	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349395	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	54182	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349396	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	54777	train		43	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349397	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	56787	train		42	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349398	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	56364	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349399	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	50644	train		39	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349400	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	52561	train		30	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349401	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	56014	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349402	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	54784	train		45	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349403	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	50723	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349404	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	52578	train		44	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349405	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	51128	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349406	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	53711	train		30	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349407	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	56056	train		28	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349408	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	55193	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349409	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	55820	train		43	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349410	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	58898	train		42	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349411	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	54851	train		28	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19349412	CHINA_41273__merged__V3-V4	CHINA_41273	V3-V4	merged	54912	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR12145271	CHINA_43872__paired__V4	CHINA_43872	V4	paired	48825	train		19	male	healthy		isolate=RC-HD11 (healthy-donor arm)	A
+SRR12145272	CHINA_43872__paired__V4	CHINA_43872	V4	paired	50881	train		34	female	healthy		isolate=RC-HD10 (healthy-donor arm)	A
+SRR12145274	CHINA_43872__paired__V4	CHINA_43872	V4	paired	46632	train		27	female	healthy		isolate=RC-HD8 (healthy-donor arm)	A
+SRR12145275	CHINA_43872__paired__V4	CHINA_43872	V4	paired	51417	train		30	male	healthy		isolate=RC-HD7 (healthy-donor arm)	A
+SRR12145276	CHINA_43872__paired__V4	CHINA_43872	V4	paired	51093	train		21	female	healthy		isolate=RC-HD6 (healthy-donor arm)	A
+SRR12145278	CHINA_43872__paired__V4	CHINA_43872	V4	paired	49825	train		60	male	healthy		isolate=RC-HD5 (healthy-donor arm)	A
+SRR12145279	CHINA_43872__paired__V4	CHINA_43872	V4	paired	46610	train		67	male	healthy		isolate=RC-HD4 (healthy-donor arm)	A
+SRR12145281	CHINA_43872__paired__V4	CHINA_43872	V4	paired	49042	train		20	female	healthy		isolate=RC-HD2 (healthy-donor arm)	A
+SRR12145282	CHINA_43872__paired__V4	CHINA_43872	V4	paired	48612	train		18	female	healthy		isolate=RC-HD1 (healthy-donor arm)	A
+SRR11311705	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	150075	train		46	female	healthy		host_disease=healthy control	A
+SRR11311706	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	143784	train		41	female	healthy		host_disease=healthy control	A
+SRR11311707	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	137879	train		49	female	healthy		host_disease=healthy control	A
+SRR11311708	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	180079	train		51	male	healthy		host_disease=healthy control	A
+SRR11311709	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	192491	train		33	female	healthy		host_disease=healthy control	A
+SRR11311716	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	94859	train		58	male	healthy		host_disease=healthy control	A
+SRR11311725	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	94944	train		34	female	healthy		host_disease=healthy control	A
+SRR11311736	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	148331	train		54	female	healthy		host_disease=healthy control	A
+SRR11311743	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	123336	train		48	female	healthy		host_disease=healthy control	A
+SRR11311744	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	154632	train		59	male	healthy		host_disease=healthy control	A
+SRR11311745	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	93831	train		65	female	healthy		host_disease=healthy control	A
+SRR11311746	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	111731	train		42	male	healthy		host_disease=healthy control	A
+SRR11311747	HIJAZI20_EU__paired__V1-V2	HIJAZI20_EU	V1-V2	paired	143748	train		52	female	healthy		host_disease=healthy control	A
+SRR19140325	INDIA_36346__paired__V4	INDIA_36346	V4	paired	70282	train		20	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140326	INDIA_36346__paired__V4	INDIA_36346	V4	paired	72602	train		22	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140327	INDIA_36346__paired__V4	INDIA_36346	V4	paired	67647	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140328	INDIA_36346__paired__V4	INDIA_36346	V4	paired	71422	train		22	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140329	INDIA_36346__paired__V4	INDIA_36346	V4	paired	67195	train		30	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140330	INDIA_36346__paired__V4	INDIA_36346	V4	paired	94625	train		20	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140332	INDIA_36346__paired__V4	INDIA_36346	V4	paired	83294	train		23	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140343	INDIA_36346__paired__V4	INDIA_36346	V4	paired	72198	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140348	INDIA_36346__paired__V4	INDIA_36346	V4	paired	64204	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140349	INDIA_36346__paired__V4	INDIA_36346	V4	paired	80926	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140350	INDIA_36346__paired__V4	INDIA_36346	V4	paired	41319	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140351	INDIA_36346__paired__V4	INDIA_36346	V4	paired	99020	train		28	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140352	INDIA_36346__paired__V4	INDIA_36346	V4	paired	75471	train		28	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140353	INDIA_36346__paired__V4	INDIA_36346	V4	paired	71383	train		20	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140354	INDIA_36346__paired__V4	INDIA_36346	V4	paired	62683	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR19140355	INDIA_36346__paired__V4	INDIA_36346	V4	paired	96640	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR261471	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	6254	train		35		healthy		sample name=S-AKO06	A
+DRR261472	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	6549	train		37		healthy		sample name=S-AKO07	A
+DRR261473	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	7201	train		42		healthy		sample name=S-AKO08	A
+DRR261477	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	6574	train		42		healthy		sample name=S-AKO12	A
+DRR261480	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	7249	train		48		healthy		sample name=S-AKO15	A
+DRR261483	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	6448	train		33		healthy		sample name=S-AKO18	A
+DRR261485	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	5553	train		42		healthy		sample name=S-AKO21	A
+DRR261486	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	7128	train		45		healthy		sample name=S-AKO23	A
+DRR261489	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	6862	train		34		healthy		sample name=S-AKO26	A
+DRR261490	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	5723	train		35		healthy		sample name=S-AKO28	A
+DRR261491	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	7701	train		46		healthy		sample name=S-AKO29	A
+DRR261492	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	6132	train		31		healthy		sample name=S-AKO30	A
+DRR261495	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	8653	train		38		healthy		sample name=S-BANK05	A
+DRR261497	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	7131	train		31		healthy		sample name=S-BANK07	A
+DRR261498	JAPAN_10651__single__V1-V2	JAPAN_10651	V1-V2	single	8698	train		29		healthy		sample name=S-BANK08	A
+DRR261468	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	5420	train		36		healthy		sample name=S-AKO01	A
+DRR261469	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	4707	train		47		healthy		sample name=S-AKO02	A
+DRR261470	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	4392	train		25		healthy		sample name=S-AKO04	A
+DRR261474	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	5160	train		38		healthy		sample name=S-AKO09	A
+DRR261475	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	5917	train		28		healthy		sample name=S-AKO10	A
+DRR261476	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	7199	train		39		healthy		sample name=S-AKO11	A
+DRR261478	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	7879	train		41		healthy		sample name=S-AKO13	A
+DRR261479	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	5709	train		39		healthy		sample name=S-AKO14	A
+DRR261481	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	7694	train		40		healthy		sample name=S-AKO16	A
+DRR261482	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	5568	train		39		healthy		sample name=S-AKO17	A
+DRR261484	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	4722	train		48		healthy		sample name=S-AKO19	A
+DRR261487	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	7305	train		35		healthy		sample name=S-AKO24	A
+DRR261488	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	5340	train		41		healthy		sample name=S-AKO25	A
+DRR261493	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	9407	train		41		healthy		sample name=S-BANK01	A
+DRR261494	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	10124	train		31		healthy		sample name=S-BANK04	A
+DRR261496	JAPAN_10651__single_long__V1-V2	JAPAN_10651	V1-V2	single_long	11232	train		33		healthy		sample name=S-BANK06	A
+DRR296162	JAPAN_11746__paired__V1-V2	JAPAN_11746	V1-V2	paired	11069	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR296164	JAPAN_11746__paired__V1-V2	JAPAN_11746	V1-V2	paired	18765	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR296170	JAPAN_11746__paired__V1-V2	JAPAN_11746	V1-V2	paired	13768	train		37	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR296172	JAPAN_11746__paired__V1-V2	JAPAN_11746	V1-V2	paired	18901	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR296178	JAPAN_11746__paired__V1-V2	JAPAN_11746	V1-V2	paired	15817	train		28	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534315	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	61559	train		39	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534317	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	53953	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534320	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	56261	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534322	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	59577	train		33	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534325	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	58974	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534327	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	73973	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534330	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	31427	train		47	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534331	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	29679	train		44	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534333	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	31292	train		39	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534334	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	21194	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534336	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	31543	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534337	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	34480	train		35	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534339	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	41554	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534340	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	13542	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534342	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	42336	train		38	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534344	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	52640	train		38	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534347	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	31576	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534348	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	32576	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534350	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	27004	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534351	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	35319	train		33	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534353	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	62079	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534355	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	51851	train		29	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534358	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	27097	train		37	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534359	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	27519	train		38	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534361	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	65519	train		36	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534363	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	70561	train		35	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534366	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	53693	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534368	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	60301	train		33	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534371	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	59095	train		30	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534373	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	67793	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534376	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	28642	train		38	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534377	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	29614	train		37	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534379	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	61712	train		38	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534381	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	66113	train		39	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534384	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	42495	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534385	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	14420	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534387	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	26200	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534388	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	21417	train		33	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534390	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	25952	train		43	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534391	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	27433	train		40	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534393	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	25004	train		37	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534394	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	51098	train		32	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534396	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	56072	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534398	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	74538	train		33	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534401	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	26163	train		40	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534402	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	23161	train		40	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534404	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	28457	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534405	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	21408	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534407	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	22793	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534408	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	24348	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534410	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	41191	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534411	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	18792	train		28	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534413	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	25884	train		41	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534414	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	31109	train		40	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534416	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	45287	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534418	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	57868	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534421	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	34295	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534422	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	28199	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534424	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	34551	train		30	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534425	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	54833	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534427	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	35937	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534428	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	14842	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534430	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	48446	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534432	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	58684	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534435	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	33650	train		41	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534436	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	36484	train		38	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534438	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	59169	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534440	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	56344	train		29	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534443	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	27213	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534444	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	32024	train		32	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534446	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	29118	train		40	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534447	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	36321	train		39	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534449	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	30595	train		36	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534450	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	64877	train		37	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534452	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	31962	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534453	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	59238	train		38	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534455	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	28170	train		37	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534456	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	25331	train		37	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534458	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	28452	train		38	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534459	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	33695	train		37	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534461	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	109042	train		29	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534462	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	29925	train		29	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534464	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	49826	train		43	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534465	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	48035	train		37	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534467	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	38270	train		35	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534468	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	25099	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534470	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	36942	train		31	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534471	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	18546	train		29	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534473	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	56709	train		36	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534475	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	67190	train		35	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534478	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	51481	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534479	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	46089	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534481	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	35512	train		41	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534483	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	25818	train		37	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534486	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	70872	train		49	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534487	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	63913	train		39	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534489	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	41928	train		33	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534490	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	34461	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534492	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	27436	train		32	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534494	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	14792	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534497	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	39996	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534498	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	77309	train		36	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534500	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	42711	train		39	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534501	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	51022	train		32	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534503	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	57469	train		42	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534504	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	103908	train		39	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534506	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	32518	train		34	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+DRR534507	JAPAN_17623__paired__V1-V2	JAPAN_17623	V1-V2	paired	35281	train		36	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR4991545	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	33753	train		66		healthy		disorder=healthy	A
+ERR4991548	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	5603	train		55		healthy		disorder=healthy	A
+ERR4991549	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	36565	train		53		healthy		disorder=healthy	A
+ERR4991550	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	31386	train		43		healthy		disorder=healthy	A
+ERR4991551	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	21638	train		29		healthy		disorder=healthy	A
+ERR4991552	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	50988	train		60		healthy		disorder=healthy	A
+ERR4991553	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	6971	train		31		healthy		disorder=healthy	A
+ERR4991554	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	51171	train		31		healthy		disorder=healthy	A
+ERR4991555	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	41874	train		31		healthy		disorder=healthy	A
+ERR4991569	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	99381	train		66		healthy		disorder=healthy	A
+ERR4991570	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	139567	train		59		healthy		disorder=healthy	A
+ERR4991571	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	158123	train		68		healthy		disorder=healthy	A
+ERR4991572	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	121501	train		55		healthy		disorder=healthy	A
+ERR4991573	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	95501	train		53		healthy		disorder=healthy	A
+ERR4991574	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	102573	train		43		healthy		disorder=healthy	A
+ERR4991575	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	124954	train		29		healthy		disorder=healthy	A
+ERR4991576	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	136002	train		60		healthy		disorder=healthy	A
+ERR4991577	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	70114	train		31		healthy		disorder=healthy	A
+ERR4991578	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	101771	train		31		healthy		disorder=healthy	A
+ERR4991579	KUMPITSCH20_EU__paired__V4	KUMPITSCH20_EU	V4	paired	121222	train		31		healthy		disorder=healthy	A
+SRR5559378	LEE17_CN__single__V4	LEE17_CN	V4	single	121085	train		45	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559379	LEE17_CN__single__V4	LEE17_CN	V4	single	87744	train		57	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559380	LEE17_CN__single__V4	LEE17_CN	V4	single	115990	train		47	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559381	LEE17_CN__single__V4	LEE17_CN	V4	single	91584	train		43	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559382	LEE17_CN__single__V4	LEE17_CN	V4	single	100050	train		37	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559383	LEE17_CN__single__V4	LEE17_CN	V4	single	90742	train		77	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559384	LEE17_CN__single__V4	LEE17_CN	V4	single	121184	train		39	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559385	LEE17_CN__single__V4	LEE17_CN	V4	single	97118	train		33	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559386	LEE17_CN__single__V4	LEE17_CN	V4	single	88559	train		50	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559387	LEE17_CN__single__V4	LEE17_CN	V4	single	106691	train		40	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559388	LEE17_CN__single__V4	LEE17_CN	V4	single	39415	train		67	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559389	LEE17_CN__single__V4	LEE17_CN	V4	single	22784	train		90	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559390	LEE17_CN__single__V4	LEE17_CN	V4	single	30611	train		51	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559391	LEE17_CN__single__V4	LEE17_CN	V4	single	36211	train		45	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559392	LEE17_CN__single__V4	LEE17_CN	V4	single	33351	train		66	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559393	LEE17_CN__single__V4	LEE17_CN	V4	single	40136	train		42	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559394	LEE17_CN__single__V4	LEE17_CN	V4	single	39311	train		75	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559395	LEE17_CN__single__V4	LEE17_CN	V4	single	37538	train		56	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559396	LEE17_CN__single__V4	LEE17_CN	V4	single	37765	train		68	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559397	LEE17_CN__single__V4	LEE17_CN	V4	single	41000	train		60	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559408	LEE17_CN__single__V4	LEE17_CN	V4	single	173534	train		61	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559409	LEE17_CN__single__V4	LEE17_CN	V4	single	113705	train		70	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559410	LEE17_CN__single__V4	LEE17_CN	V4	single	219380	train		70	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559411	LEE17_CN__single__V4	LEE17_CN	V4	single	194220	train		70	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559412	LEE17_CN__single__V4	LEE17_CN	V4	single	55966	train		40	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559413	LEE17_CN__single__V4	LEE17_CN	V4	single	63383	train		65	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559414	LEE17_CN__single__V4	LEE17_CN	V4	single	98528	train		45	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559415	LEE17_CN__single__V4	LEE17_CN	V4	single	74173	train		54	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559416	LEE17_CN__single__V4	LEE17_CN	V4	single	119054	train		52	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559417	LEE17_CN__single__V4	LEE17_CN	V4	single	159340	train		71	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559448	LEE17_CN__single__V4	LEE17_CN	V4	single	36260	train		59	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559449	LEE17_CN__single__V4	LEE17_CN	V4	single	9206	train		55	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559450	LEE17_CN__single__V4	LEE17_CN	V4	single	40290	train		58	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559451	LEE17_CN__single__V4	LEE17_CN	V4	single	27519	train		59	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559452	LEE17_CN__single__V4	LEE17_CN	V4	single	39921	train		46	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559453	LEE17_CN__single__V4	LEE17_CN	V4	single	32288	train		53	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559454	LEE17_CN__single__V4	LEE17_CN	V4	single	37840	train		46	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559455	LEE17_CN__single__V4	LEE17_CN	V4	single	37381	train		30	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559456	LEE17_CN__single__V4	LEE17_CN	V4	single	12488	train		61	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559457	LEE17_CN__single__V4	LEE17_CN	V4	single	12208	train		75	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559478	LEE17_CN__single__V4	LEE17_CN	V4	single	88377	train		43	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559479	LEE17_CN__single__V4	LEE17_CN	V4	single	101114	train		51	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559480	LEE17_CN__single__V4	LEE17_CN	V4	single	87841	train		33	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559481	LEE17_CN__single__V4	LEE17_CN	V4	single	99677	train		31	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559482	LEE17_CN__single__V4	LEE17_CN	V4	single	118797	train		37	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559483	LEE17_CN__single__V4	LEE17_CN	V4	single	76677	train		37	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559484	LEE17_CN__single__V4	LEE17_CN	V4	single	76109	train		31	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559485	LEE17_CN__single__V4	LEE17_CN	V4	single	105387	train		50	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559486	LEE17_CN__single__V4	LEE17_CN	V4	single	93647	train		43	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559487	LEE17_CN__single__V4	LEE17_CN	V4	single	101324	train		46	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559488	LEE17_CN__single__V4	LEE17_CN	V4	single	45521	train		79	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559489	LEE17_CN__single__V4	LEE17_CN	V4	single	41350	train		65	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559490	LEE17_CN__single__V4	LEE17_CN	V4	single	187884	train		42	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559491	LEE17_CN__single__V4	LEE17_CN	V4	single	155955	train		64	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559492	LEE17_CN__single__V4	LEE17_CN	V4	single	83828	train		75	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559493	LEE17_CN__single__V4	LEE17_CN	V4	single	117109	train		75	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559494	LEE17_CN__single__V4	LEE17_CN	V4	single	115557	train		49	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559495	LEE17_CN__single__V4	LEE17_CN	V4	single	88257	train		45	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559496	LEE17_CN__single__V4	LEE17_CN	V4	single	105450	train		52	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559497	LEE17_CN__single__V4	LEE17_CN	V4	single	158075	train		48	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559521	LEE17_CN__single__V4	LEE17_CN	V4	single	172300	train		46	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559522	LEE17_CN__single__V4	LEE17_CN	V4	single	187460	train		35	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559523	LEE17_CN__single__V4	LEE17_CN	V4	single	159734	train		59	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559524	LEE17_CN__single__V4	LEE17_CN	V4	single	152985	train		60	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559525	LEE17_CN__single__V4	LEE17_CN	V4	single	216519	train		52	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559526	LEE17_CN__single__V4	LEE17_CN	V4	single	188561	train		44	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559527	LEE17_CN__single__V4	LEE17_CN	V4	single	107387	train		40	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559528	LEE17_CN__single__V4	LEE17_CN	V4	single	119275	train		36	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559529	LEE17_CN__single__V4	LEE17_CN	V4	single	234149	train		54	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559530	LEE17_CN__single__V4	LEE17_CN	V4	single	254218	train		63	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559551	LEE17_CN__single__V4	LEE17_CN	V4	single	10991	train		30	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559552	LEE17_CN__single__V4	LEE17_CN	V4	single	10769	train		49	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559567	LEE17_CN__single__V4	LEE17_CN	V4	single	155381	train		49	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559568	LEE17_CN__single__V4	LEE17_CN	V4	single	98335	train		59	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559569	LEE17_CN__single__V4	LEE17_CN	V4	single	109195	train		36	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559570	LEE17_CN__single__V4	LEE17_CN	V4	single	98265	train		54	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559571	LEE17_CN__single__V4	LEE17_CN	V4	single	110729	train		37	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559572	LEE17_CN__single__V4	LEE17_CN	V4	single	80236	train		37	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559573	LEE17_CN__single__V4	LEE17_CN	V4	single	128141	train		51	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559574	LEE17_CN__single__V4	LEE17_CN	V4	single	60432	train		63	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559575	LEE17_CN__single__V4	LEE17_CN	V4	single	73710	train		44	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559576	LEE17_CN__single__V4	LEE17_CN	V4	single	131569	train		73	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559577	LEE17_CN__single__V4	LEE17_CN	V4	single	29044	train		77	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559578	LEE17_CN__single__V4	LEE17_CN	V4	single	30087	train		34	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559579	LEE17_CN__single__V4	LEE17_CN	V4	single	54513	train		65	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559580	LEE17_CN__single__V4	LEE17_CN	V4	single	32352	train		54	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559581	LEE17_CN__single__V4	LEE17_CN	V4	single	55942	train		51	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559582	LEE17_CN__single__V4	LEE17_CN	V4	single	51411	train		31	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559583	LEE17_CN__single__V4	LEE17_CN	V4	single	76302	train		62	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559584	LEE17_CN__single__V4	LEE17_CN	V4	single	42304	train		41	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559585	LEE17_CN__single__V4	LEE17_CN	V4	single	26022	train		60	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559586	LEE17_CN__single__V4	LEE17_CN	V4	single	23434	train		71	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559636	LEE17_CN__single__V4	LEE17_CN	V4	single	81545	train		59	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559637	LEE17_CN__single__V4	LEE17_CN	V4	single	78262	train		35	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559638	LEE17_CN__single__V4	LEE17_CN	V4	single	82821	train		38	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559639	LEE17_CN__single__V4	LEE17_CN	V4	single	99533	train		44	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559640	LEE17_CN__single__V4	LEE17_CN	V4	single	106996	train		30	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559641	LEE17_CN__single__V4	LEE17_CN	V4	single	85287	train		48	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559642	LEE17_CN__single__V4	LEE17_CN	V4	single	81877	train		42	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559643	LEE17_CN__single__V4	LEE17_CN	V4	single	97049	train		65	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559644	LEE17_CN__single__V4	LEE17_CN	V4	single	32959	train		62	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559645	LEE17_CN__single__V4	LEE17_CN	V4	single	90452	train		74	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559666	LEE17_CN__single__V4	LEE17_CN	V4	single	29571	train		89	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559667	LEE17_CN__single__V4	LEE17_CN	V4	single	29479	train		54	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559668	LEE17_CN__single__V4	LEE17_CN	V4	single	30544	train		39	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559669	LEE17_CN__single__V4	LEE17_CN	V4	single	34369	train		58	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559670	LEE17_CN__single__V4	LEE17_CN	V4	single	31385	train		58	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559671	LEE17_CN__single__V4	LEE17_CN	V4	single	37220	train		83	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559672	LEE17_CN__single__V4	LEE17_CN	V4	single	39803	train		47	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559673	LEE17_CN__single__V4	LEE17_CN	V4	single	38116	train		71	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559674	LEE17_CN__single__V4	LEE17_CN	V4	single	41854	train		36	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559675	LEE17_CN__single__V4	LEE17_CN	V4	single	40622	train		44	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559686	LEE17_CN__single__V4	LEE17_CN	V4	single	130549	train		55	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559687	LEE17_CN__single__V4	LEE17_CN	V4	single	113474	train		57	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559688	LEE17_CN__single__V4	LEE17_CN	V4	single	68697	train		32	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559689	LEE17_CN__single__V4	LEE17_CN	V4	single	135258	train		57	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559690	LEE17_CN__single__V4	LEE17_CN	V4	single	138744	train		33	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559691	LEE17_CN__single__V4	LEE17_CN	V4	single	79088	train		73	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559692	LEE17_CN__single__V4	LEE17_CN	V4	single	94406	train		55	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559693	LEE17_CN__single__V4	LEE17_CN	V4	single	176969	train		52	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559694	LEE17_CN__single__V4	LEE17_CN	V4	single	202145	train		49	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559695	LEE17_CN__single__V4	LEE17_CN	V4	single	133105	train		72	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559697	LEE17_CN__single__V4	LEE17_CN	V4	single	60222	train		54	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559698	LEE17_CN__single__V4	LEE17_CN	V4	single	101568	train		30	female	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559699	LEE17_CN__single__V4	LEE17_CN	V4	single	78829	train		24	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559705	LEE17_CN__single__V4	LEE17_CN	V4	single	96736	train		42	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR5559706	LEE17_CN__single__V4	LEE17_CN	V4	single	63509	train		35	male	healthy		health_status_raw=Oral Neoplasm (Healthy Control)	A
+SRR3720338	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	45407	train		47	female	healthy		isolate=C001	A
+SRR3720339	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	79283	train		26	female	healthy		isolate=C003	A
+SRR3720340	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	81642	train		27	female	healthy		isolate=C015	A
+SRR3720341	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	62404	train		31	female	healthy		isolate=C016	A
+SRR3720342	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	84113	train		34	female	healthy		isolate=C017	A
+SRR3720343	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	82554	train		40	female	healthy		isolate=C018	A
+SRR3720344	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	60379	train		27	female	healthy		isolate=C019	A
+SRR3720345	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	72927	train		26	female	healthy		isolate=C020	A
+SRR3720346	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	70895	train		26	female	healthy		isolate=C021	A
+SRR3720347	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	84108	train		26	female	healthy		isolate=C022	A
+SRR3720348	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	44763	train		26	female	healthy		isolate=C024	A
+SRR3720349	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	63235	train		37	female	healthy		isolate=C025	A
+SRR3720350	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	74696	train		28	female	healthy		isolate=C004	A
+SRR3720361	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	61903	train		36	female	healthy		isolate=C005	A
+SRR3720372	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	83185	train		42	female	healthy		isolate=C007	A
+SRR3720377	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	68164	train		46	female	healthy		isolate=C008	A
+SRR3720378	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	66812	train		31	female	healthy		isolate=C009	A
+SRR3720379	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	68001	train		42	female	healthy		isolate=C011	A
+SRR3720380	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	42503	train		31	female	healthy		isolate=C012	A
+SRR3720381	LINDHEIM16_EU__paired__V1-V2	LINDHEIM16_EU	V1-V2	paired	82516	train		36	female	healthy		isolate=C014	A
+ERR6365827	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	26188	train		25	female	healthy		condition=healthy	A
+ERR6365828	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	32137	train		67	female	healthy		condition=healthy	A
+ERR6365829	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	33171	train		21	male	healthy		condition=healthy	A
+ERR6365830	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	41125	train		23	male	healthy		condition=healthy	A
+ERR6365831	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	28650	train		21	female	healthy		condition=healthy	A
+ERR6365832	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	30715	train		31	male	healthy		condition=healthy	A
+ERR6365833	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	51672	train		23	female	healthy		condition=healthy	A
+ERR6365834	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	27784	train		35	male	healthy		condition=healthy	A
+ERR6365835	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	27508	train		24	female	healthy		condition=healthy	A
+ERR6365836	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34035	train		28	male	healthy		condition=healthy	A
+ERR6365837	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	26495	train		31	male	healthy		condition=healthy	A
+ERR6365838	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	27075	train		24	female	healthy		condition=healthy	A
+ERR6365839	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	30835	train		27	male	healthy		condition=healthy	A
+ERR6365840	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	39445	train		29	female	healthy		condition=healthy	A
+ERR6365841	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	29255	train		25	female	healthy		condition=healthy	A
+ERR6365842	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	39845	train		22	female	healthy		condition=healthy	A
+ERR6365843	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	39620	train		26	male	healthy		condition=healthy	A
+ERR6365844	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34882	train		40	male	healthy		condition=healthy	A
+ERR6365845	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	57645	train		33	male	healthy		condition=healthy	A
+ERR6365846	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	28293	train		31	female	healthy		condition=healthy	A
+ERR6365847	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	29736	train		26	male	healthy		condition=healthy	A
+ERR6365848	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	32336	train		78	male	healthy		condition=healthy	A
+ERR6365849	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	32592	train		68	female	healthy		condition=healthy	A
+ERR6365850	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	35895	train		25	female	healthy		condition=healthy	A
+ERR6365851	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	41548	train		27	male	healthy		condition=healthy	A
+ERR6365852	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	39324	train		25	female	healthy		condition=healthy	A
+ERR6365853	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	35787	train		26	male	healthy		condition=healthy	A
+ERR6365854	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	42952	train		59	female	healthy		condition=healthy	A
+ERR6365855	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34315	train		50	male	healthy		condition=healthy	A
+ERR6365856	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34115	train		22	female	healthy		condition=healthy	A
+ERR6365857	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	39799	train		23	female	healthy		condition=healthy	A
+ERR6365858	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	24798	train		25	female	healthy		condition=healthy	A
+ERR6365859	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34589	train		22	female	healthy		condition=healthy	A
+ERR6365860	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	40655	train		24	male	healthy		condition=healthy	A
+ERR6365861	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	36532	train		26	female	healthy		condition=healthy	A
+ERR6365862	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	39566	train		29	female	healthy		condition=healthy	A
+ERR6365863	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34993	train		24	female	healthy		condition=healthy	A
+ERR6365864	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	39882	train		24	female	healthy		condition=healthy	A
+ERR6365865	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	33586	train		27	female	healthy		condition=healthy	A
+ERR6365866	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34060	train		24	female	healthy		condition=healthy	A
+ERR6365867	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	35506	train		22	female	healthy		condition=healthy	A
+ERR6365868	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	31104	train		31	male	healthy		condition=healthy	A
+ERR6365869	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	36444	train		71	male	healthy		condition=healthy	A
+ERR6365870	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	53110	train		69	male	healthy		condition=healthy	A
+ERR6365871	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	49797	train		26	female	healthy		condition=healthy	A
+ERR6365872	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34829	train		24	female	healthy		condition=healthy	A
+ERR6365873	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	30499	train		29	female	healthy		condition=healthy	A
+ERR6365874	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	31177	train		22	female	healthy		condition=healthy	A
+ERR6365875	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	46091	train		24	female	healthy		condition=healthy	A
+ERR6365876	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	64214	train		26	female	healthy		condition=healthy	A
+ERR6365877	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34140	train		66	male	healthy		condition=healthy	A
+ERR6365878	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	37300	train		28	male	healthy		condition=healthy	A
+ERR6365879	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	50196	train		27	male	healthy		condition=healthy	A
+ERR6365880	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	29125	train		23	female	healthy		condition=healthy	A
+ERR6365881	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	58552	train		28	male	healthy		condition=healthy	A
+ERR6365882	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	40407	train		27	female	healthy		condition=healthy	A
+ERR6365883	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	49646	train		34	female	healthy		condition=healthy	A
+ERR6365884	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	48711	train		23	female	healthy		condition=healthy	A
+ERR6365885	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	34465	train		23	female	healthy		condition=healthy	A
+ERR6365886	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	41616	train		23	male	healthy		condition=healthy	A
+ERR6365887	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	46864	train		63	male	healthy		condition=healthy	A
+ERR6365888	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	59004	train		36	female	healthy		condition=healthy	A
+ERR6365889	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	74012	train		24	female	healthy		condition=healthy	A
+ERR6365890	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	32704	train		23	male	healthy		condition=healthy	A
+ERR6365891	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	45452	train		22	male	healthy		condition=healthy	A
+ERR6365892	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	33420	train		25	male	healthy		condition=healthy	A
+ERR6365893	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	69128	train		24	male	healthy		condition=healthy	A
+ERR6365894	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	120082	train		27	male	healthy		condition=healthy	A
+ERR6365895	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	82259	train		22	female	healthy		condition=healthy	A
+ERR6365896	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	58869	train		72	male	healthy		condition=healthy	A
+ERR6365897	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	33581	train		65	male	healthy		condition=healthy	A
+ERR6365898	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	37255	train		25	male	healthy		condition=healthy	A
+ERR6365899	NETHERLAN_46654__merged__V3-V4	NETHERLAN_46654	V3-V4	merged	37956	train		25	female	healthy		condition=healthy	A
+SRR16599878	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	110562	train		41	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599879	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	61812	train		51	female	healthy		source label, not verifiable from the deposited record	A
+SRR16599880	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	83228	train		36	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599882	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	69740	train		45	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599885	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	58979	train		72	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599886	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	87082	train		61	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599887	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	100575	train		40	female	healthy		source label, not verifiable from the deposited record	A
+SRR16599915	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	62376	train		40	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599918	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	73073	train		35	female	healthy		source label, not verifiable from the deposited record	A
+SRR16599919	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	74930	train		38	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599923	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	69094	train		30	female	healthy		source label, not verifiable from the deposited record	A
+SRR16599924	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	101042	train		48	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599925	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	91941	train		32	female	healthy		source label, not verifiable from the deposited record	A
+SRR16599927	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	69360	train		39	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599928	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	61683	train		32	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599930	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	63511	train		40	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599931	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	98154	train		44	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599932	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	107656	train		47	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599933	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	58112	train		35	female	healthy		source label, not verifiable from the deposited record	A
+SRR16599934	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	86271	train		37	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599935	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	127976	train		40	male	healthy		source label, not verifiable from the deposited record	A
+SRR16599936	PORTUGAL_74247__paired__V1-V2	PORTUGAL_74247	V1-V2	single	120155	train		41	female	healthy		source label, not verifiable from the deposited record	A
+SRR11487711	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	122976	train		44		healthy		Global_Grade_0	A
+SRR11487720	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	120116	train		35		healthy		Global_Grade_0	A
+SRR11487722	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	121303	train		57		healthy		Global_Grade_0	A
+SRR11487726	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	123455	train		39		healthy		Global_Grade_0	A
+SRR11487727	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	131041	train		40		healthy		Global_Grade_0	A
+SRR11487732	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	125321	train		57		healthy		Global_Grade_0	A
+SRR11487754	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	136036	train		46		healthy		Global_Grade_0	A
+SRR11487765	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	128123	train		39		healthy		Global_Grade_0	A
+SRR11487775	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	142356	train		39		healthy		Global_Grade_0	A
+SRR11487777	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	124661	train		42		healthy		Global_Grade_0	A
+SRR11487781	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	148219	train		35		healthy		Global_Grade_0	A
+SRR11487783	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	134876	train		39		healthy		Global_Grade_0	A
+SRR11487784	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	102627	train		38		healthy		Global_Grade_0	A
+SRR11487785	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	113903	train		36		healthy		Global_Grade_0	A
+SRR11487786	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	122671	train		45		healthy		Global_Grade_0	A
+SRR11487787	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	145079	train		54		healthy		Global_Grade_0	A
+SRR11487788	RELVAS21_EU__paired__V3-V4	RELVAS21_EU	V3-V4	paired	136604	train		38		healthy		Global_Grade_0	A
+SRR10394987	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	49658	train		48		healthy		experimental_factor=Control	A
+SRR10394988	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	49386	train		46		healthy		experimental_factor=Control	A
+SRR10394989	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	22282	train		43		healthy		experimental_factor=Control	A
+SRR10394992	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	47020	train		32		healthy		experimental_factor=Control	A
+SRR10394993	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	43024	train		32		healthy		experimental_factor=Control	A
+SRR10394999	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	81331	train		40		healthy		experimental_factor=Control	A
+SRR10395002	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	51099	train		39		healthy		experimental_factor=Control	A
+SRR10395003	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	31125	train		35		healthy		experimental_factor=Control	A
+SRR10395004	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	62674	train		45		healthy		experimental_factor=Control	A
+SRR10395005	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	47854	train		40		healthy		experimental_factor=Control	A
+SRR10395012	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	66866	train		50		healthy		experimental_factor=Control	A
+SRR10395014	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	48934	train		32		healthy		experimental_factor=Control	A
+SRR10395017	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	40653	train		44		healthy		experimental_factor=Control	A
+SRR10395018	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	53179	train		32		healthy		experimental_factor=Control	A
+SRR10395022	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	61554	train		35		healthy		experimental_factor=Control	A
+SRR10395023	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	36875	train		39		healthy		experimental_factor=Control	A
+SRR10395024	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	65793	train		27		healthy		experimental_factor=Control	A
+SRR10395025	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	51042	train		27		healthy		experimental_factor=Control	A
+SRR10395026	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	45805	train		34		healthy		experimental_factor=Control	A
+SRR10395029	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	48172	train		21		healthy		experimental_factor=Control	A
+SRR10395030	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	58904	train		36		healthy		experimental_factor=Control	A
+SRR10395031	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	44616	train		34		healthy		experimental_factor=Control	A
+SRR10395036	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	43949	train		21		healthy		experimental_factor=Control	A
+SRR10395039	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	69451	train		21		healthy		experimental_factor=Control	A
+SRR10395040	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	67738	train		33		healthy		experimental_factor=Control	A
+SRR10395042	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	37100	train		28		healthy		experimental_factor=Control	A
+SRR10395044	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	43735	train		33		healthy		experimental_factor=Control	A
+SRR10395047	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	38334	train		47		healthy		experimental_factor=Control	A
+SRR10395048	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	52524	train		36		healthy		experimental_factor=Control	A
+SRR10395050	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	53162	train		48		healthy		experimental_factor=Control	A
+SRR10395051	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	36092	train		34		healthy		experimental_factor=Control	A
+SRR10395054	SOHAIL19_QA__paired__V3-V4	SOHAIL19_QA	V3-V4	paired	48517	train		39		healthy		experimental_factor=Control	A
+SRR25921030	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	132262	train		77	female	healthy		sample_title=Control	A
+SRR25921031	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	113547	train		79	male	healthy		sample_title=Control	A
+SRR25921032	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	115847	train		79	male	healthy		sample_title=Control	A
+SRR25921035	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	121334	train		79	male	healthy		sample_title=Control	A
+SRR25921036	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	127197	train		80	male	healthy		sample_title=Control	A
+SRR25921037	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	108605	train		80	male	healthy		sample_title=Control	A
+SRR25921038	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	120261	train		80	male	healthy		sample_title=Control	A
+SRR25921039	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	82262	train		81	male	healthy		sample_title=Control	A
+SRR25921040	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	84497	train		81	male	healthy		sample_title=Control	A
+SRR25921041	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	88936	train		81	male	healthy		sample_title=Control	A
+SRR25921042	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	160676	train		83	male	healthy		sample_title=Control	A
+SRR25921043	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	105128	train		83	male	healthy		sample_title=Control	A
+SRR25921044	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	76425	train		83	male	healthy		sample_title=Control	A
+SRR25921046	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	90692	train		71	female	healthy		sample_title=Control	A
+SRR25921047	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	104595	train		71	female	healthy		sample_title=Control	A
+SRR25921062	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	163819	train		50	male	healthy		sample_title=Control	A
+SRR25921063	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	195948	train		50	male	healthy		sample_title=Control	A
+SRR25921064	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	143220	train		50	male	healthy		sample_title=Control	A
+SRR25921065	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	91513	train		55	female	healthy		sample_title=Control	A
+SRR25921066	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	141256	train		55	female	healthy		sample_title=Control	A
+SRR25921067	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	92229	train		55	female	healthy		sample_title=Control	A
+SRR25921069	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	125938	train		84	male	healthy		sample_title=Control	A
+SRR25921070	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	127852	train		84	male	healthy		sample_title=Control	A
+SRR25921071	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	145339	train		84	male	healthy		sample_title=Control	A
+SRR25921072	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	116380	train		60	male	healthy		sample_title=Control	A
+SRR25921073	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	112830	train		60	male	healthy		sample_title=Control	A
+SRR25921074	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	127943	train		60	male	healthy		sample_title=Control	A
+SRR25921075	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	144825	train		53	female	healthy		sample_title=Control	A
+SRR25921076	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	126975	train		53	female	healthy		sample_title=Control	A
+SRR25921077	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	128559	train		56	male	healthy		sample_title=Control	A
+SRR25921078	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	99877	train		56	male	healthy		sample_title=Control	A
+SRR25921080	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	149932	train		56	male	healthy		sample_title=Control	A
+SRR25921081	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	193013	train		69	male	healthy		sample_title=Control	A
+SRR25921082	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	137682	train		69	male	healthy		sample_title=Control	A
+SRR25921083	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	132729	train		69	male	healthy		sample_title=Control	A
+SRR25921084	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	225436	train		57	female	healthy		sample_title=Control	A
+SRR25921085	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	151812	train		57	female	healthy		sample_title=Control	A
+SRR25921086	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	139406	train		57	female	healthy		sample_title=Control	A
+SRR25921087	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	107547	train		69	male	healthy		sample_title=Control	A
+SRR25921088	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	113272	train		69	male	healthy		sample_title=Control	A
+SRR25921089	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	100853	train		69	male	healthy		sample_title=Control	A
+SRR25921091	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	120761	train		60	female	healthy		sample_title=Control	A
+SRR25921092	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	131858	train		60	female	healthy		sample_title=Control	A
+SRR25921093	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	116293	train		61	male	healthy		sample_title=Control	A
+SRR25921120	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	95604	train		75	female	healthy		sample_title=Control	A
+SRR25921121	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	116927	train		68	female	healthy		sample_title=Control	A
+SRR25921122	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	83540	train		57	male	healthy		sample_title=Control	A
+SRR25921123	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	81447	train		57	male	healthy		sample_title=Control	A
+SRR25921124	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	113679	train		57	male	healthy		sample_title=Control	A
+SRR25921125	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	145133	train		77	female	healthy		sample_title=Control	A
+SRR25921126	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	79283	train		54	male	healthy		sample_title=Control	A
+SRR25921127	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	83676	train		54	male	healthy		sample_title=Control	A
+SRR25921128	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	91780	train		60	male	healthy		sample_title=Control	A
+SRR25921129	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	74835	train		60	male	healthy		sample_title=Control	A
+SRR25921130	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	66754	train		60	male	healthy		sample_title=Control	A
+SRR25921131	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	119963	train		56	male	healthy		sample_title=Control	A
+SRR25921132	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	109388	train		56	male	healthy		sample_title=Control	A
+SRR25921133	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	115220	train		56	male	healthy		sample_title=Control	A
+SRR25921134	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	144436	train		74	male	healthy		sample_title=Control	A
+SRR25921136	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	83332	train		52	male	healthy		sample_title=Control	A
+SRR25921137	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	63719	train		52	male	healthy		sample_title=Control	A
+SRR25921138	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	134596	train		74	male	healthy		sample_title=Control	A
+SRR25921139	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	84611	train		52	male	healthy		sample_title=Control	A
+SRR25921140	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	93193	train		66	female	healthy		sample_title=Control	A
+SRR25921141	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	96364	train		66	female	healthy		sample_title=Control	A
+SRR25921142	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	90819	train		66	female	healthy		sample_title=Control	A
+SRR25921143	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	87704	train		69	male	healthy		sample_title=Control	A
+SRR25921144	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	94589	train		69	male	healthy		sample_title=Control	A
+SRR25921145	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	74948	train		69	male	healthy		sample_title=Control	A
+SRR25921147	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	87409	train		48	female	healthy		sample_title=Control	A
+SRR25921148	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	126340	train		48	female	healthy		sample_title=Control	A
+SRR25921149	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	109008	train		48	female	healthy		sample_title=Control	A
+SRR25921150	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	174264	train		74	male	healthy		sample_title=Control	A
+SRR25921151	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	109142	train		52	male	healthy		sample_title=Control	A
+SRR25921152	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	84217	train		52	male	healthy		sample_title=Control	A
+SRR25921153	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	109818	train		52	male	healthy		sample_title=Control	A
+SRR25921154	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	169270	train		52	male	healthy		sample_title=Control	A
+SRR25921155	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	172458	train		52	male	healthy		sample_title=Control	A
+SRR25921156	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	175207	train		52	male	healthy		sample_title=Control	A
+SRR25921168	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	95806	train		63	male	healthy		sample_title=Control	A
+SRR25921169	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	155386	train		63	male	healthy		sample_title=Control	A
+SRR25921170	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	126683	train		63	male	healthy		sample_title=Control	A
+SRR25921171	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	151880	train		65	female	healthy		sample_title=Control	A
+SRR25921172	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	200251	train		65	female	healthy		sample_title=Control	A
+SRR25921173	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	207368	train		65	female	healthy		sample_title=Control	A
+SRR25921175	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	139483	train		77	female	healthy		sample_title=Control	A
+SRR25921176	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	135245	train		77	female	healthy		sample_title=Control	A
+SRR25921177	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	118798	train		58	male	healthy		sample_title=Control	A
+SRR25921178	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	124900	train		58	male	healthy		sample_title=Control	A
+SRR25921179	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	146355	train		58	male	healthy		sample_title=Control	A
+SRR25921180	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	155127	train		56	male	healthy		sample_title=Control	A
+SRR25921181	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	139509	train		56	male	healthy		sample_title=Control	A
+SRR25921182	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	155620	train		56	male	healthy		sample_title=Control	A
+SRR25921183	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	156253	train		77	female	healthy		sample_title=Control	A
+SRR25921184	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	141167	train		82	female	healthy		sample_title=Control	A
+SRR25921186	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	168745	train		53	female	healthy		sample_title=Control	A
+SRR25921187	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	141330	train		60	male	healthy		sample_title=Control	A
+SRR25921188	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	169733	train		60	male	healthy		sample_title=Control	A
+SRR25921189	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	195219	train		60	male	healthy		sample_title=Control	A
+SRR25921190	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	98484	train		61	male	healthy		sample_title=Control	A
+SRR25921191	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	128788	train		61	male	healthy		sample_title=Control	A
+SRR25921192	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	171398	train		69	male	healthy		sample_title=Control	A
+SRR25921193	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	168417	train		69	male	healthy		sample_title=Control	A
+SRR25921194	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	137981	train		63	male	healthy		sample_title=Control	A
+SRR25921195	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	135378	train		63	male	healthy		sample_title=Control	A
+SRR25921196	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	70729	train		63	male	healthy		sample_title=Control	A
+SRR25921198	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	154334	train		58	male	healthy		sample_title=Control	A
+SRR25921199	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	163152	train		58	male	healthy		sample_title=Control	A
+SRR25921200	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	111935	train		58	male	healthy		sample_title=Control	A
+SRR25921201	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	144802	train		58	male	healthy		sample_title=Control	A
+SRR25921202	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	154613	train		58	male	healthy		sample_title=Control	A
+SRR25921203	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	155896	train		58	male	healthy		sample_title=Control	A
+SRR25921204	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	200356	train		62	male	healthy		sample_title=Control	A
+SRR25921205	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	142587	train		62	male	healthy		sample_title=Control	A
+SRR25921206	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	120850	train		62	male	healthy		sample_title=Control	A
+SRR25921207	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	120758	train		52	male	healthy		sample_title=Control	A
+SRR25921210	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	108941	train		52	male	healthy		sample_title=Control	A
+SRR25921211	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	116152	train		52	male	healthy		sample_title=Control	A
+SRR25921212	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	174640	train		62	male	healthy		sample_title=Control	A
+SRR25921213	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	121316	train		62	male	healthy		sample_title=Control	A
+SRR25921214	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	118657	train		62	male	healthy		sample_title=Control	A
+SRR25921215	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	109501	train		61	male	healthy		sample_title=Control	A
+SRR25921216	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	110821	train		61	male	healthy		sample_title=Control	A
+SRR25921217	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	84157	train		61	male	healthy		sample_title=Control	A
+SRR25921218	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	77954	train		52	female	healthy		sample_title=Control	A
+SRR25921219	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	74504	train		52	female	healthy		sample_title=Control	A
+SRR25921221	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	103667	train		54	male	healthy		sample_title=Control	A
+SRR25921222	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	105253	train		87	female	healthy		sample_title=Control	A
+SRR25921223	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	97678	train		87	female	healthy		sample_title=Control	A
+SRR25921224	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	87715	train		62	male	healthy		sample_title=Control	A
+SRR25921225	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	131945	train		62	male	healthy		sample_title=Control	A
+SRR25921226	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	129397	train		62	male	healthy		sample_title=Control	A
+SRR25921227	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	89266	train		63	male	healthy		sample_title=Control	A
+SRR25921228	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	101735	train		63	male	healthy		sample_title=Control	A
+SRR25921229	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	102226	train		63	male	healthy		sample_title=Control	A
+SRR25921230	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	122873	train		59	male	healthy		sample_title=Control	A
+SRR25921231	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	148184	train		59	male	healthy		sample_title=Control	A
+SRR25921233	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	142869	train		59	male	healthy		sample_title=Control	A
+SRR25921275	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	102267	train		49	male	healthy		sample_title=Control	A
+SRR25921276	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	94958	train		49	male	healthy		sample_title=Control	A
+SRR25921277	SOUTHKORE_13236__paired__V3-V4	SOUTHKORE_13236	V3-V4	paired	162341	train		49	male	healthy		sample_title=Control	A
+SRR16600170	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	46769	train		47	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600171	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	115937	train		51	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600173	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	65840	train		48	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600176	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	38165	train		72	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600177	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	55686	train		61	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600180	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	102705	train		37	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600182	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	102705	train		46	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600183	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	73929	train		47	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600189	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	80396	train		50	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600193	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	97878	train		50	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600195	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	87212	train		39	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600196	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	72347	train		42	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600197	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	83940	train		35	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600198	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	100163	train		39	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600199	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	96720	train		38	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600200	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	105195	train		36	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600201	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	107708	train		44	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600203	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	74113	train		57	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600204	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	88020	train		41	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600205	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	103849	train		44	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600206	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	66364	train		46	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600207	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	81948	train		39	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600208	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	87712	train		54	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600218	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	111031	train		38	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600229	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	125357	train		57	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600234	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	55730	train		26	female	healthy		source label, not verifiable from the deposited record	A
+SRR16600237	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	49079	train		51	male	healthy		source label, not verifiable from the deposited record	A
+SRR16600238	SPAIN_74796__paired__V1-V2	SPAIN_74796	V1-V2	single	43576	train		48	male	healthy		source label, not verifiable from the deposited record	A
+SRR24976947	SPAIN_83278__paired__V3-V4	SPAIN_83278	V3-V4	paired	18184	train		42	female	healthy		Group=non-SS Periodontal.DX=0	A
+SRR24976959	SPAIN_83278__paired__V3-V4	SPAIN_83278	V3-V4	paired	26150	train		54	female	healthy		Group=non-SS Periodontal.DX=0	A
+ERR4296609	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	100353	train		64	male	healthy		alias=Normal-132	A
+ERR4296610	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	120976	train		50	male	healthy		alias=Normal-136	A
+ERR4296611	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	115549	train		55	male	healthy		alias=Normal-193	A
+ERR4296612	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	82891	train		48	male	healthy		alias=Normal-219	A
+ERR4296613	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	92878	train		49	male	healthy		alias=Normal-251	A
+ERR4296614	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	109548	train		53	male	healthy		alias=Normal-252	A
+ERR4296615	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	127356	train		40	male	healthy		alias=Normal-284	A
+ERR4296616	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	144602	train		53	male	healthy		alias=Normal-307	A
+ERR4296617	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	113864	train		55	male	healthy		alias=Normal-315	A
+ERR4296618	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	62246	train		61	male	healthy		alias=Normal-330	A
+ERR4296619	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	118065	train		62	male	healthy		alias=Normal-335	A
+ERR4296620	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	132044	train		40	male	healthy		alias=Normal-378	A
+ERR4296621	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	102474	train		50	male	healthy		alias=Normal-381	A
+ERR4296622	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	127470	train		52	male	healthy		alias=Normal-412	A
+ERR4296623	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	108105	train		40	male	healthy		alias=Normal-427	A
+ERR4296624	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	85608	train		60	male	healthy		alias=Normal-485	A
+ERR4296625	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	124617	train		44	male	healthy		alias=Normal-487	A
+ERR4296626	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	117203	train		46	male	healthy		alias=Normal-550	A
+ERR4296627	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	111066	train		52	male	healthy		alias=Normal-682	A
+ERR4296628	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	80270	train		41	male	healthy		alias=Normal-724	A
+ERR4296629	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	108875	train		36	male	healthy		alias=Normal-728	A
+ERR4296630	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	89740	train		28	male	healthy		alias=Normal-729	A
+ERR4296631	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	96192	train		44	male	healthy		alias=Normal-739	A
+ERR4296632	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	72567	train		26	male	healthy		alias=Normal-770	A
+ERR4296633	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	131523	train		37	male	healthy		alias=Normal-788	A
+ERR4296634	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	84714	train		46	male	healthy		alias=Normal-813	A
+ERR4296635	TAIWAN_39064__paired__V3-V4	TAIWAN_39064	V3-V4	paired	138030	train		47	male	healthy		alias=Normal-818	A
+SRR3932818	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	44107	train		27	male	healthy		alias=HC001	A
+SRR3932819	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	50165	train		31	female	healthy		alias=HC002	A
+SRR3932820	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	33142	train		23	female	healthy		alias=HC011	A
+SRR3932821	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	56189	train		58	female	healthy		alias=HC012	A
+SRR3932822	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	27368	train		24	female	healthy		alias=HC013	A
+SRR3932823	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	56477	train		23	female	healthy		alias=HC014	A
+SRR3932824	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	65392	train		24	female	healthy		alias=HC015	A
+SRR3932825	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	47890	train		28	female	healthy		alias=HC016	A
+SRR3932826	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	53095	train		63	female	healthy		alias=HC017	A
+SRR3932827	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	40043	train		64	female	healthy		alias=HC018	A
+SRR3932828	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	38834	train		69	female	healthy		alias=HC019	A
+SRR3932829	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	51083	train		43	male	healthy		alias=HC020	A
+SRR3932830	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	53762	train		27	male	healthy		alias=HC003	A
+SRR3932841	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	9006	train		27	male	healthy		alias=HC004	A
+SRR3932852	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	18955	train		24	male	healthy		alias=HC005	A
+SRR3932863	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	21409	train		30	female	healthy		alias=HC006	A
+SRR3932874	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	17989	train		28	female	healthy		alias=HC007	A
+SRR3932877	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	32161	train		45	female	healthy		alias=HC008	A
+SRR3932878	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	26949	train		25	female	healthy		alias=HC009	A
+SRR3932879	TIAN17_US__merged__V3-V4	TIAN17_US	V3-V4	merged	35379	train		24	female	healthy		alias=HC010	A
+ERR2640324	USA_27304__paired__V4	USA_27304	V4	paired	51196	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640329	USA_27304__paired__V4	USA_27304	V4	paired	54131	train		21	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640413	USA_27304__paired__V4	USA_27304	V4	paired	61016	train		20	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640422	USA_27304__paired__V4	USA_27304	V4	paired	57186	train		25	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640424	USA_27304__paired__V4	USA_27304	V4	paired	79854	train		28	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640434	USA_27304__paired__V4	USA_27304	V4	paired	31899	train		21	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640440	USA_27304__paired__V4	USA_27304	V4	paired	62862	train		19	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640449	USA_27304__paired__V4	USA_27304	V4	paired	46808	train		20	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640456	USA_27304__paired__V4	USA_27304	V4	paired	104816	train		19	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640462	USA_27304__paired__V4	USA_27304	V4	paired	47427	train		20	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640464	USA_27304__paired__V4	USA_27304	V4	paired	76039	train		19	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640468	USA_27304__paired__V4	USA_27304	V4	paired	80747	train		23	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640472	USA_27304__paired__V4	USA_27304	V4	paired	82260	train		26	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640476	USA_27304__paired__V4	USA_27304	V4	paired	50771	train		23	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640502	USA_27304__paired__V4	USA_27304	V4	paired	150494	train		21	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640510	USA_27304__paired__V4	USA_27304	V4	paired	85864	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640512	USA_27304__paired__V4	USA_27304	V4	paired	91211	train		22	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640514	USA_27304__paired__V4	USA_27304	V4	paired	37797	train		32	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640517	USA_27304__paired__V4	USA_27304	V4	paired	98615	train		20	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640528	USA_27304__paired__V4	USA_27304	V4	paired	68849	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640536	USA_27304__paired__V4	USA_27304	V4	paired	76626	train		23	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640537	USA_27304__paired__V4	USA_27304	V4	paired	53106	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR2640538	USA_27304__paired__V4	USA_27304	V4	paired	58408	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510476	USA_29169__single__V4	USA_29169	V4	single	74227	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510494	USA_29169__single__V4	USA_29169	V4	single	102297	train		32	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510497	USA_29169__single__V4	USA_29169	V4	single	108932	train		41	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510503	USA_29169__single__V4	USA_29169	V4	single	85229	train		70	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510508	USA_29169__single__V4	USA_29169	V4	single	81528	train		62	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510511	USA_29169__single__V4	USA_29169	V4	single	78967	train		24	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510515	USA_29169__single__V4	USA_29169	V4	single	63848	train		50	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510523	USA_29169__single__V4	USA_29169	V4	single	73721	train		31	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR3510532	USA_29169__single__V4	USA_29169	V4	single	93001	train		22	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR3951124	USA_30897__paired__V4	USA_30897	V4	paired	97313	train		28.1	female	healthy		Study_HIVStatus=HIVneg	A
+SRR3951129	USA_30897__paired__V4	USA_30897	V4	paired	15545	train		38.87	male	healthy		Study_HIVStatus=HIVneg	A
+SRR3951140	USA_30897__paired__V4	USA_30897	V4	paired	18678	train		36.03	female	healthy		Study_HIVStatus=HIVneg	A
+SRR3951146	USA_30897__paired__V4	USA_30897	V4	paired	704998	train		46.2	female	healthy		Study_HIVStatus=HIVneg	A
+SRR3951151	USA_30897__paired__V4	USA_30897	V4	paired	103168	train		36.37	female	healthy		Study_HIVStatus=HIVneg	A
+SRR3951157	USA_30897__paired__V4	USA_30897	V4	paired	107399	train		29	female	healthy		Study_HIVStatus=HIVneg	A
+SRR3951162	USA_30897__paired__V4	USA_30897	V4	paired	80481	train		43.28	female	healthy		Study_HIVStatus=HIVneg	A
+SRR3951168	USA_30897__paired__V4	USA_30897	V4	paired	72613	train		26.49	female	healthy		Study_HIVStatus=HIVneg	A
+SRR14874921	USA_39492__single__V1-V3	USA_39492	V1-V3	single	17531	train		22.89	male	healthy		perio__index=No dentate=Yes	A
+SRR14874923	USA_39492__single__V1-V3	USA_39492	V1-V3	single	37292	train		55.66	female	healthy		perio__index=No dentate=Yes	A
+SRR14874925	USA_39492__single__V1-V3	USA_39492	V1-V3	single	34880	train		27.06	female	healthy		perio__index=No dentate=Yes	A
+SRR14874930	USA_39492__single__V1-V3	USA_39492	V1-V3	single	31657	train		38.88	female	healthy		perio__index=No dentate=Yes	A
+SRR14874932	USA_39492__single__V1-V3	USA_39492	V1-V3	single	32785	train		38.88	female	healthy		perio__index=No dentate=Yes	A
+SRR14874933	USA_39492__single__V1-V3	USA_39492	V1-V3	single	43997	train		37.12	female	healthy		perio__index=No dentate=Yes	A
+SRR14874935	USA_39492__single__V1-V3	USA_39492	V1-V3	single	42291	train		56.37	male	healthy		perio__index=No dentate=Yes	A
+SRR14874938	USA_39492__single__V1-V3	USA_39492	V1-V3	single	42754	train		61.79	female	healthy		perio__index=No dentate=Yes	A
+SRR14874939	USA_39492__single__V1-V3	USA_39492	V1-V3	single	31893	train		26.6	female	healthy		perio__index=No dentate=Yes	A
+SRR14874941	USA_39492__single__V1-V3	USA_39492	V1-V3	single	33665	train		41.59	male	healthy		perio__index=No dentate=Yes	A
+SRR14874943	USA_39492__single__V1-V3	USA_39492	V1-V3	single	36832	train		33	male	healthy		perio__index=No dentate=Yes	A
+SRR14874944	USA_39492__single__V1-V3	USA_39492	V1-V3	single	33096	train		25.9	female	healthy		perio__index=No dentate=Yes	A
+SRR14874945	USA_39492__single__V1-V3	USA_39492	V1-V3	single	44306	train		21.91	female	healthy		perio__index=No dentate=Yes	A
+SRR14874946	USA_39492__single__V1-V3	USA_39492	V1-V3	single	46889	train		24.1	female	healthy		perio__index=No dentate=Yes	A
+SRR14874947	USA_39492__single__V1-V3	USA_39492	V1-V3	single	38256	train		48.24	female	healthy		perio__index=No dentate=Yes	A
+SRR14874948	USA_39492__single__V1-V3	USA_39492	V1-V3	single	33729	train		22.7	male	healthy		perio__index=No dentate=Yes	A
+SRR14874949	USA_39492__single__V1-V3	USA_39492	V1-V3	single	39917	train		33.3	female	healthy		perio__index=No dentate=Yes	A
+SRR14874950	USA_39492__single__V1-V3	USA_39492	V1-V3	single	29533	train		28.83	female	healthy		perio__index=No dentate=Yes	A
+SRR14874956	USA_39492__single__V1-V3	USA_39492	V1-V3	single	41815	train		44.57	male	healthy		perio__index=No dentate=Yes	A
+SRR14874958	USA_39492__single__V1-V3	USA_39492	V1-V3	single	43909	train		39.19	female	healthy		perio__index=No dentate=Yes	A
+SRR14874959	USA_39492__single__V1-V3	USA_39492	V1-V3	single	35560	train		34.85	female	healthy		perio__index=No dentate=Yes	A
+SRR14874960	USA_39492__single__V1-V3	USA_39492	V1-V3	single	33957	train		66.53	male	healthy		perio__index=No dentate=Yes	A
+SRR14874961	USA_39492__single__V1-V3	USA_39492	V1-V3	single	39142	train		24.22	female	healthy		perio__index=No dentate=Yes	A
+SRR14874962	USA_39492__single__V1-V3	USA_39492	V1-V3	single	37007	train		34.45	female	healthy		perio__index=No dentate=Yes	A
+SRR14874963	USA_39492__single__V1-V3	USA_39492	V1-V3	single	35953	train		24.46	male	healthy		perio__index=No dentate=Yes	A
+SRR14874970	USA_39492__single__V1-V3	USA_39492	V1-V3	single	47021	train		25	male	healthy		perio__index=No dentate=Yes	A
+SRR14874975	USA_39492__single__V1-V3	USA_39492	V1-V3	single	51775	train		19	female	healthy		perio__index=No dentate=Yes	A
+SRR14874977	USA_39492__single__V1-V3	USA_39492	V1-V3	single	50282	train		60	female	healthy		perio__index=No dentate=Yes	A
+SRR14874979	USA_39492__single__V1-V3	USA_39492	V1-V3	single	50542	train		24	female	healthy		perio__index=No dentate=Yes	A
+SRR14875004	USA_39492__single__V1-V3	USA_39492	V1-V3	single	50242	train		18	male	healthy		perio__index=No dentate=Yes	A
+SRR14875016	USA_39492__single__V1-V3	USA_39492	V1-V3	single	31907	train		29.9	female	healthy		perio__index=No dentate=Yes	A
+SRR14875019	USA_39492__single__V1-V3	USA_39492	V1-V3	single	41866	train		55.73	male	healthy		perio__index=No dentate=Yes	A
+SRR14875025	USA_39492__single__V1-V3	USA_39492	V1-V3	single	38942	train		34.46	female	healthy		perio__index=No dentate=Yes	A
+SRR14875027	USA_39492__single__V1-V3	USA_39492	V1-V3	single	37643	train		29.52	female	healthy		perio__index=No dentate=Yes	A
+SRR14875029	USA_39492__single__V1-V3	USA_39492	V1-V3	single	30418	train		22.07	male	healthy		perio__index=No dentate=Yes	A
+SRR14875031	USA_39492__single__V1-V3	USA_39492	V1-V3	single	37559	train		37.75	female	healthy		perio__index=No dentate=Yes	A
+SRR14875034	USA_39492__single__V1-V3	USA_39492	V1-V3	single	45236	train		50.55	female	healthy		perio__index=No dentate=Yes	A
+SRR14875043	USA_39492__single__V1-V3	USA_39492	V1-V3	single	47478	train		19.69	male	healthy		perio__index=No dentate=Yes	A
+SRR14875045	USA_39492__single__V1-V3	USA_39492	V1-V3	single	29122	train		33.26	male	healthy		perio__index=No dentate=Yes	A
+SRR14875046	USA_39492__single__V1-V3	USA_39492	V1-V3	single	37981	train		72.75	female	healthy		perio__index=No dentate=Yes	A
+SRR14875047	USA_39492__single__V1-V3	USA_39492	V1-V3	single	29672	train		64.71	female	healthy		perio__index=No dentate=Yes	A
+SRR14875048	USA_39492__single__V1-V3	USA_39492	V1-V3	single	27897	train		27.23	male	healthy		perio__index=No dentate=Yes	A
+SRR14875051	USA_39492__single__V1-V3	USA_39492	V1-V3	single	37926	train		33.32	female	healthy		perio__index=No dentate=Yes	A
+SRR14875052	USA_39492__single__V1-V3	USA_39492	V1-V3	single	38470	train		48.42	male	healthy		perio__index=No dentate=Yes	A
+SRR14875053	USA_39492__single__V1-V3	USA_39492	V1-V3	single	41436	train		29.9	female	healthy		perio__index=No dentate=Yes	A
+SRR14875054	USA_39492__single__V1-V3	USA_39492	V1-V3	single	36686	train		42.45	female	healthy		perio__index=No dentate=Yes	A
+SRR14875055	USA_39492__single__V1-V3	USA_39492	V1-V3	single	49027	train		19	female	healthy		perio__index=No dentate=Yes	A
+ERR7013439	USA_48040__single__V4	USA_48040	V4	single	20502	train		70	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013441	USA_48040__single__V4	USA_48040	V4	single	23371	train		25	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013443	USA_48040__single__V4	USA_48040	V4	single	20679	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013445	USA_48040__single__V4	USA_48040	V4	single	38152	train		59	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013447	USA_48040__single__V4	USA_48040	V4	single	27450	train		34	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013449	USA_48040__single__V4	USA_48040	V4	single	24439	train		30	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013451	USA_48040__single__V4	USA_48040	V4	single	39990	train		61	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013453	USA_48040__single__V4	USA_48040	V4	single	21637	train		63	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013455	USA_48040__single__V4	USA_48040	V4	single	14948	train		28	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013457	USA_48040__single__V4	USA_48040	V4	single	42655	train		56	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013459	USA_48040__single__V4	USA_48040	V4	single	23994	train		61	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013463	USA_48040__single__V4	USA_48040	V4	single	24345	train		54	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013465	USA_48040__single__V4	USA_48040	V4	single	23656	train		42	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013467	USA_48040__single__V4	USA_48040	V4	single	20709	train		65	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013469	USA_48040__single__V4	USA_48040	V4	single	25892	train		28	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013473	USA_48040__single__V4	USA_48040	V4	single	21397	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013477	USA_48040__single__V4	USA_48040	V4	single	20914	train		28	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013481	USA_48040__single__V4	USA_48040	V4	single	22212	train		36	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013483	USA_48040__single__V4	USA_48040	V4	single	29263	train		24	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013485	USA_48040__single__V4	USA_48040	V4	single	24091	train		63	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013487	USA_48040__single__V4	USA_48040	V4	single	28641	train		63	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+ERR7013491	USA_48040__single__V4	USA_48040	V4	single	21327	train		61	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR13021985	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36247	train		62	female	healthy		host_disease=CON	A
+SRR13021986	USA_74379__single__V1-V3	USA_74379	V1-V3	single	35087	train		37.17	male	healthy		host_disease=CON	A
+SRR13021987	USA_74379__single__V1-V3	USA_74379	V1-V3	single	40886	train		36.79	female	healthy		host_disease=CON	A
+SRR13021988	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37684	train		52.16	male	healthy		host_disease=CON	A
+SRR13021991	USA_74379__single__V1-V3	USA_74379	V1-V3	single	34411	train		45.94	female	healthy		host_disease=CON	A
+SRR13021994	USA_74379__single__V1-V3	USA_74379	V1-V3	single	35360	train		68.09	female	healthy		host_disease=CON	A
+SRR13021995	USA_74379__single__V1-V3	USA_74379	V1-V3	single	46331	train		35	male	healthy		host_disease=Control	A
+SRR13021996	USA_74379__single__V1-V3	USA_74379	V1-V3	single	29067	train		58.74	female	healthy		host_disease=CON	A
+SRR13021997	USA_74379__single__V1-V3	USA_74379	V1-V3	single	28059	train		63.21	female	healthy		host_disease=CON	A
+SRR13021998	USA_74379__single__V1-V3	USA_74379	V1-V3	single	30703	train		76.31	female	healthy		host_disease=CON	A
+SRR13021999	USA_74379__single__V1-V3	USA_74379	V1-V3	single	40086	train		65.07	female	healthy		host_disease=CON	A
+SRR13022000	USA_74379__single__V1-V3	USA_74379	V1-V3	single	29037	train		50.15	male	healthy		host_disease=CON	A
+SRR13022002	USA_74379__single__V1-V3	USA_74379	V1-V3	single	35502	train		52.48	female	healthy		host_disease=CON	A
+SRR13022003	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37826	train		48	female	healthy		host_disease=CON	A
+SRR13022005	USA_74379__single__V1-V3	USA_74379	V1-V3	single	35433	train		59.33	male	healthy		host_disease=CON	A
+SRR13022007	USA_74379__single__V1-V3	USA_74379	V1-V3	single	25840	train		73.09	female	healthy		host_disease=CON	A
+SRR13022008	USA_74379__single__V1-V3	USA_74379	V1-V3	single	30395	train		52.48	female	healthy		host_disease=CON	A
+SRR13022009	USA_74379__single__V1-V3	USA_74379	V1-V3	single	41121	train		55.93	female	healthy		host_disease=CON	A
+SRR13022010	USA_74379__single__V1-V3	USA_74379	V1-V3	single	38712	train		31.64	male	healthy		host_disease=CON	A
+SRR13022013	USA_74379__single__V1-V3	USA_74379	V1-V3	single	44915	train		35.56	male	healthy		host_disease=CON	A
+SRR13022014	USA_74379__single__V1-V3	USA_74379	V1-V3	single	38058	train		66.1	female	healthy		host_disease=CON	A
+SRR13022016	USA_74379__single__V1-V3	USA_74379	V1-V3	single	34650	train		38.24	female	healthy		host_disease=CON	A
+SRR13022017	USA_74379__single__V1-V3	USA_74379	V1-V3	single	43561	train		57	female	healthy		host_disease=Control	A
+SRR13022019	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37776	train		35	female	healthy		host_disease=CON	A
+SRR13022020	USA_74379__single__V1-V3	USA_74379	V1-V3	single	54983	train		56.86	male	healthy		host_disease=CON	A
+SRR13022022	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36529	train		88	male	healthy		host_disease=CON	A
+SRR13022024	USA_74379__single__V1-V3	USA_74379	V1-V3	single	51575	train		49	male	healthy		host_disease=CON	A
+SRR13022025	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37679	train		68	male	healthy		host_disease=CON	A
+SRR13022027	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36792	train		64.22	male	healthy		host_disease=CON	A
+SRR13022028	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37050	train		70	male	healthy		host_disease=Control	A
+SRR13022029	USA_74379__single__V1-V3	USA_74379	V1-V3	single	50757	train		75	male	healthy		host_disease=CON	A
+SRR13022030	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37611	train		48	male	healthy		host_disease=CON	A
+SRR13022031	USA_74379__single__V1-V3	USA_74379	V1-V3	single	45493	train		63	female	healthy		host_disease=CON	A
+SRR13022033	USA_74379__single__V1-V3	USA_74379	V1-V3	single	48113	train		64.11	male	healthy		host_disease=CON	A
+SRR13022034	USA_74379__single__V1-V3	USA_74379	V1-V3	single	43030	train		41	female	healthy		host_disease=CON	A
+SRR13022035	USA_74379__single__V1-V3	USA_74379	V1-V3	single	53485	train		77	male	healthy		host_disease=CON	A
+SRR13022036	USA_74379__single__V1-V3	USA_74379	V1-V3	single	54773	train		40	female	healthy		host_disease=CON	A
+SRR13022037	USA_74379__single__V1-V3	USA_74379	V1-V3	single	51451	train		70	male	healthy		host_disease=CON	A
+SRR13022038	USA_74379__single__V1-V3	USA_74379	V1-V3	single	47505	train		75	female	healthy		host_disease=CON	A
+SRR13022039	USA_74379__single__V1-V3	USA_74379	V1-V3	single	40341	train		44	female	healthy		host_disease=Control	A
+SRR13022041	USA_74379__single__V1-V3	USA_74379	V1-V3	single	47102	train		75	male	healthy		host_disease=CON	A
+SRR13022042	USA_74379__single__V1-V3	USA_74379	V1-V3	single	43624	train		77	female	healthy		host_disease=CON	A
+SRR13022044	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37522	train		35	female	healthy		host_disease=CON	A
+SRR13022047	USA_74379__single__V1-V3	USA_74379	V1-V3	single	42670	train		72	female	healthy		host_disease=CON	A
+SRR13022049	USA_74379__single__V1-V3	USA_74379	V1-V3	single	38132	train		32	female	healthy		host_disease=CON	A
+SRR13022051	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36492	train		35	female	healthy		host_disease=Control	A
+SRR13022052	USA_74379__single__V1-V3	USA_74379	V1-V3	single	39193	train		59	female	healthy		host_disease=Control	A
+SRR13022053	USA_74379__single__V1-V3	USA_74379	V1-V3	single	47270	train		70	male	healthy		host_disease=Control	A
+SRR13022055	USA_74379__single__V1-V3	USA_74379	V1-V3	single	52222	train		70	male	healthy		host_disease=Control	A
+SRR13022056	USA_74379__single__V1-V3	USA_74379	V1-V3	single	47510	train		68	male	healthy		host_disease=Control	A
+SRR13022057	USA_74379__single__V1-V3	USA_74379	V1-V3	single	54920	train		75	male	healthy		host_disease=Control	A
+SRR13022058	USA_74379__single__V1-V3	USA_74379	V1-V3	single	38443	train		59	female	healthy		host_disease=Control	A
+SRR13022059	USA_74379__single__V1-V3	USA_74379	V1-V3	single	42653	train		59	male	healthy		host_disease=Control	A
+SRR13022060	USA_74379__single__V1-V3	USA_74379	V1-V3	single	34014	train		33	male	healthy		host_disease=Control	A
+SRR13022062	USA_74379__single__V1-V3	USA_74379	V1-V3	single	42664	train		30	female	healthy		host_disease=Control	A
+SRR13022064	USA_74379__single__V1-V3	USA_74379	V1-V3	single	47458	train		66	male	healthy		host_disease=Control	A
+SRR13022066	USA_74379__single__V1-V3	USA_74379	V1-V3	single	42574	train		28	male	healthy		host_disease=Control	A
+SRR13022067	USA_74379__single__V1-V3	USA_74379	V1-V3	single	42360	train		64	male	healthy		host_disease=Control	A
+SRR13022068	USA_74379__single__V1-V3	USA_74379	V1-V3	single	49048	train		55	female	healthy		host_disease=Control	A
+SRR13022070	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36661	train		52	female	healthy		host_disease=Control	A
+SRR13022071	USA_74379__single__V1-V3	USA_74379	V1-V3	single	38890	train		41.22	female	healthy		host_disease=Control	A
+SRR13022072	USA_74379__single__V1-V3	USA_74379	V1-V3	single	47190	train		65	female	healthy		host_disease=Control	A
+SRR13022073	USA_74379__single__V1-V3	USA_74379	V1-V3	single	51586	train		36	female	healthy		host_disease=Control	A
+SRR13022076	USA_74379__single__V1-V3	USA_74379	V1-V3	single	38808	train		38	female	healthy		host_disease=Control	A
+SRR13022077	USA_74379__single__V1-V3	USA_74379	V1-V3	single	50860	train		41.11	female	healthy		host_disease=Control	A
+SRR13022078	USA_74379__single__V1-V3	USA_74379	V1-V3	single	39104	train		76	male	healthy		host_disease=Control	A
+SRR13022079	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36848	train		60	female	healthy		host_disease=Control	A
+SRR13022080	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36129	train		42.45	female	healthy		host_disease=CON	A
+SRR13022081	USA_74379__single__V1-V3	USA_74379	V1-V3	single	30453	train		71.66	female	healthy		host_disease=CON	A
+SRR13022082	USA_74379__single__V1-V3	USA_74379	V1-V3	single	36724	train		87.95	female	healthy		host_disease=CON	A
+SRR13022083	USA_74379__single__V1-V3	USA_74379	V1-V3	single	40316	train		66.63	female	healthy		host_disease=CON	A
+SRR13022084	USA_74379__single__V1-V3	USA_74379	V1-V3	single	33990	train		48.07	female	healthy		host_disease=CON	A
+SRR13022086	USA_74379__single__V1-V3	USA_74379	V1-V3	single	32810	train		68.44	female	healthy		host_disease=CON	A
+SRR13022087	USA_74379__single__V1-V3	USA_74379	V1-V3	single	41084	train		77.65	female	healthy		host_disease=CON	A
+SRR13022088	USA_74379__single__V1-V3	USA_74379	V1-V3	single	53963	train		59	male	healthy		host_disease=Control	A
+SRR13022090	USA_74379__single__V1-V3	USA_74379	V1-V3	single	37368	train		74.95	female	healthy		host_disease=CON	A
+SRR13022091	USA_74379__single__V1-V3	USA_74379	V1-V3	single	32875	train		71.72	male	healthy		host_disease=CON	A
+SRR13022094	USA_74379__single__V1-V3	USA_74379	V1-V3	single	21879	train		32.64	female	healthy		host_disease=CON	A
+SRR13022095	USA_74379__single__V1-V3	USA_74379	V1-V3	single	44551	train		70.62	female	healthy		host_disease=CON	A
+SRR13022096	USA_74379__single__V1-V3	USA_74379	V1-V3	single	39970	train		46.93	male	healthy		host_disease=CON	A
+SRR13022097	USA_74379__single__V1-V3	USA_74379	V1-V3	single	21890	train		40.27	male	healthy		host_disease=CON	A
+SRR13022098	USA_74379__single__V1-V3	USA_74379	V1-V3	single	35408	train		79.93	female	healthy		host_disease=CON	A
+SRR13022099	USA_74379__single__V1-V3	USA_74379	V1-V3	single	42347	train		81	male	healthy		host_disease=Control	A
+SRR13022100	USA_74379__single__V1-V3	USA_74379	V1-V3	single	32771	train		33.47	male	healthy		host_disease=CON	A
+SRR13022102	USA_74379__single__V1-V3	USA_74379	V1-V3	single	38062	train		60	male	healthy		host_disease=CON	A
+SRR13022106	USA_74379__single__V1-V3	USA_74379	V1-V3	single	26919	train		47.35	female	healthy		host_disease=CON	A
+SRR13022107	USA_74379__single__V1-V3	USA_74379	V1-V3	single	30916	train		61.94	female	healthy		host_disease=CON	A
+SRR13022108	USA_74379__single__V1-V3	USA_74379	V1-V3	single	25549	train		64.38	female	healthy		host_disease=CON	A
+SRR13022110	USA_74379__single__V1-V3	USA_74379	V1-V3	single	45234	train		67	female	healthy		host_disease=Control	A
+SRR13022111	USA_74379__single__V1-V3	USA_74379	V1-V3	single	42723	train		79	female	healthy		host_disease=Control	A
+SRR13022112	USA_74379__single__V1-V3	USA_74379	V1-V3	single	47100	train		75	male	healthy		host_disease=Control	A
+SRR3034384	WANG16_CN__paired__V4	WANG16_CN	V4	paired	18868	train		29	male	healthy		host_disease=healthy	A
+SRR3034385	WANG16_CN__paired__V4	WANG16_CN	V4	paired	13757	train		54	female	healthy		host_disease=healthy	A
+SRR3034386	WANG16_CN__paired__V4	WANG16_CN	V4	paired	14109	train		50	female	healthy		host_disease=healthy	A
+SRR3034387	WANG16_CN__paired__V4	WANG16_CN	V4	paired	18837	train		46	male	healthy		host_disease=healthy	A
+SRR3034388	WANG16_CN__paired__V4	WANG16_CN	V4	paired	12956	train		51	male	healthy		host_disease=healthy	A
+SRR3034389	WANG16_CN__paired__V4	WANG16_CN	V4	paired	17710	train		40	female	healthy		host_disease=healthy	A
+SRR3034390	WANG16_CN__paired__V4	WANG16_CN	V4	paired	18969	train		31	female	healthy		host_disease=healthy	A
+SRR3034391	WANG16_CN__paired__V4	WANG16_CN	V4	paired	23236	train		30	female	healthy		host_disease=healthy	A
+SRR3034392	WANG16_CN__paired__V4	WANG16_CN	V4	paired	13580	train		31	female	healthy		host_disease=healthy	A
+SRR3034393	WANG16_CN__paired__V4	WANG16_CN	V4	paired	21887	train		27	female	healthy		host_disease=healthy	A
+SRR3034394	WANG16_CN__paired__V4	WANG16_CN	V4	paired	18343	train		48	male	healthy		host_disease=healthy	A
+SRR3034395	WANG16_CN__paired__V4	WANG16_CN	V4	paired	19811	train		54	female	healthy		host_disease=healthy	A
+SRR3034396	WANG16_CN__paired__V4	WANG16_CN	V4	paired	35131	train		54	female	healthy		host_disease=healthy	A
+SRR3034397	WANG16_CN__paired__V4	WANG16_CN	V4	paired	65976	train		41	female	healthy		host_disease=healthy	A
+SRR3034398	WANG16_CN__paired__V4	WANG16_CN	V4	paired	50711	train		46	male	healthy		host_disease=healthy	A
+SRR3034399	WANG16_CN__paired__V4	WANG16_CN	V4	paired	20549	train		25	female	healthy		host_disease=healthy	A
+SRR3034400	WANG16_CN__paired__V4	WANG16_CN	V4	paired	16376	train		27	female	healthy		host_disease=healthy	A
+SRR3034401	WANG16_CN__paired__V4	WANG16_CN	V4	paired	89533	train		26	female	healthy		host_disease=healthy	A
+SRR9821833	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	24941	train		54	female	healthy		tissue=HC saliva	A
+SRR9821834	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	35729	train		39	female	healthy		tissue=HC saliva	A
+SRR9821836	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	31375	train		54	female	healthy		tissue=HC saliva	A
+SRR9821837	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	34281	train		55	male	healthy		tissue=HC saliva	A
+SRR9821838	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	23567	train		44	female	healthy		tissue=HC saliva	A
+SRR9821839	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	39371	train		27	male	healthy		tissue=HC saliva	A
+SRR9821840	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	39565	train		44	female	healthy		tissue=HC saliva	A
+SRR9821841	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	36594	train		38	female	healthy		tissue=HC saliva	A
+SRR9821842	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	30554	train		51	female	healthy		tissue=HC saliva	A
+SRR9821843	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	39520	train		37	female	healthy		tissue=HC saliva	A
+SRR9821856	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	35071	train		61	female	healthy		tissue=HC saliva	A
+SRR9821858	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	18938	train		24	female	healthy		tissue=HC saliva	A
+SRR9821859	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	34811	train		25	male	healthy		tissue=HC saliva	A
+SRR9821860	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	33178	train		24	female	healthy		tissue=HC saliva	A
+SRR9821861	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	27829	train		24	female	healthy		tissue=HC saliva	A
+SRR9821862	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	32459	train		40	male	healthy		tissue=HC saliva	A
+SRR9821863	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	20035	train		48	female	healthy		tissue=HC saliva	A
+SRR9821864	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	30316	train		54	female	healthy		tissue=HC saliva	A
+SRR9821865	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	37420	train		25	male	healthy		tissue=HC saliva	A
+SRR9821890	WANG20_CN__paired__V3-V4	WANG20_CN	V3-V4	paired	35422	train		39	male	healthy		tissue=HC saliva	A
+ERR1749164	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	126313	train		66		healthy		alias=H_15	A
+ERR1749165	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	163131	train		59		healthy		alias=H_16	A
+ERR1749166	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	184430	train		68		healthy		alias=H_17	A
+ERR1749167	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	146482	train		55		healthy		alias=H_18	A
+ERR1749168	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	109910	train		53		healthy		alias=H_19	A
+ERR1749169	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	122911	train		43		healthy		alias=H_20	A
+ERR1749170	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	141939	train		29		healthy		alias=H_21	A
+ERR1749172	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	94594	train		31		healthy		alias=H_23	A
+ERR1749173	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	115955	train		31		healthy		alias=H_24	A
+ERR1749174	WOLF17_EU__paired__V4	WOLF17_EU	V4	paired	139055	train		31		healthy		alias=H_25	A
+SRR10376347	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	14700	train		23	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376348	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	14612	train		27.5	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376349	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	16785	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376350	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	15215	train		26.5	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376351	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	17082	train		26	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376352	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	17332	train		24	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376353	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	14056	train		23	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376354	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	13077	train		25	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376355	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	15759	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376356	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	15076	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376358	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	14968	train		23	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376359	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	17397	train		27.5	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376360	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	15240	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376361	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	16550	train		26.5	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376362	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	15386	train		26	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376363	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	15340	train		24	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376364	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	13156	train		23	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376365	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	16455	train		25	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376366	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	19785	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR10376367	ZHU20_CN__paired__V3-V4	ZHU20_CN	V3-V4	paired	13245	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948090	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	44697	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948091	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	14653	train		23	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948092	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	27163	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948093	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	35657	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948094	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	37132	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948095	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	14247	train		24	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948096	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	12661	train		25	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948097	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	16536	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948098	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	20702	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948099	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	26065	train		28	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948150	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	28561	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948151	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	15250	train		23	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948152	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	14621	train		25	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948153	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	16201	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948154	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	17389	train		27	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948155	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	18525	train		28	female	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948156	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	33177	train		27	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948157	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	36958	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948158	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	19892	train		26	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B
+SRR8948159	ZHU20_CN_2__paired__V3-V4	ZHU20_CN_2	V3-V4	paired	17269	train		24	male	healthy_B		grade B evidence, excluded from the grade-A corpus	B

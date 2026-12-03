@@ -1,0 +1,72 @@
+round 29b  model-class benchmark
+started 2026-12-01 09:41:16
+
+random forest package     ranger
+gradient boosting package gbm
+
+corpus PDEDUP: 993 runs, 31 cohorts
+learners to run: enet, rf, gbm
+
+=========================================================
+ENET
+  leave-one-cohort-out  MAE sample 12.505  study 11.621  null 13.533
+  random five-fold      MAE sample 9.847  study 9.686
+  gap                   sample 2.658  study 1.935
+  pooled r              loco 0.3165 [0.162, 0.456]  random 0.3186 [0.208, 0.421]
+  difference in r       -0.0020
+  matched pools         gap 3.140 years, paired P = 0.0001 over 16 studies
+  elapsed for this learner 0.1 min
+
+=========================================================
+RF
+  leave-one-cohort-out  MAE sample 12.892  study 11.728  null 13.533
+  random five-fold      MAE sample 10.038  study 9.843
+  gap                   sample 2.854  study 1.885
+  pooled r              loco 0.1831 [0.043, 0.317]  random 0.2132 [0.103, 0.318]
+  difference in r       -0.0301
+  matched pools         gap 3.618 years, paired P = 0.0002 over 16 studies
+  elapsed for this learner 40.0 min
+
+=========================================================
+GBM
+  leave-one-cohort-out  MAE sample 12.780  study 11.572  null 13.533
+  random five-fold      MAE sample 9.663  study 9.486
+  gap                   sample 3.117  study 2.086
+  pooled r              loco 0.2682 [0.138, 0.389]  random 0.2779 [0.188, 0.363]
+  difference in r       -0.0097
+  matched pools         gap 3.346 years, paired P = 0.0021 over 16 studies
+  elapsed for this learner 32.2 min
+
+=========================================================
+GATE J, the elastic net through this harness against round 24a
+
+  loco MAE     here 12.505   published 12.505   ok
+  random MAE   here 9.847   published  9.847   ok
+  loco r       here 0.3165  published 0.3165   ok
+  random r     here 0.3186  published 0.3186   ok
+
+  GATE J: PASS, the harness is the published one
+
+summary across learners:
+ learner mae_loco_sample mae_rand_sample gap_sample gap_matched  paired_P
+    enet           12.51           9.847      2.658       3.140 9.155e-05
+      rf           12.89          10.038      2.854       3.618 2.136e-04
+     gbm           12.78           9.663      3.117       3.346 2.136e-03
+ r_loco r_rand r_difference
+ 0.3165 0.3186    -0.002024
+ 0.1831 0.2132    -0.030111
+ 0.2682 0.2779    -0.009728
+
+=========================================================
+WHAT THE TEXT MUST SAY
+
+  nonlinear learners with a positive MAE gap above 0.5 years: 2 of 2
+  nonlinear learners whose r difference stays inside 0.06:    2 of 2
+
+  KEEP THE SCOPE. The dissociation holds across model class. Add one
+  Results sentence giving the gap for each learner and a supplementary
+  table, and say in the Discussion that the effect is a property of
+  validation design rather than of the linear specification.
+
+elapsed 72.3 minutes
+wrote revision29b_summary.txt, r29b_model_class.csv, r29b_per_study.csv

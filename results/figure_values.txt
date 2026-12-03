@@ -1,0 +1,134 @@
+primary corpus PDEDUP: 993 runs
+loaded: step9 TRUE | step10 TRUE | step8 TRUE
+curated corpus: 993 samples, 31 cohorts, 120 genera
+
+LOCO  MAE 12.505 (null 13.533) pooled r 0.317 [0.162, 0.456]
+RAND  MAE 9.847              pooled r 0.319 [0.208, 0.421]
+gap   MAE +2.658 years, pooled r -0.002  (both: leave-one-cohort-out minus random)
+curation ratio over 200 subsamples: median 0.937 [0.740, 1.264]
+figure inputs ready (cached at reanalysis/results/fig_inputs_v3.rds; delete it to recompute)
+
+cascade: processed 4426 | genus matrix 4426 | labelled healthy 3671
+  disease 500 | excluded cohorts 1483 | unresolved 32 | TRIAD 470 | A 794 | B 392
+  graded evidence 1186 | removed at assembly 91 | curated 1095 in 33 studies
+  analysed 993 in 31 studies
+  CHECK: 3671 - 500 - 1483 - 32 - 470 = 1186 = 794 A + 392 B, then -91 = 1095, then -102 = 993
+null device 
+          1 
+
+Fig2 SOUTHKORE_13236: n 65, r 0.754, MAE 23.08, null 23.15
+
+Fig2 JAPAN_17623: n 108, r 0.152, MAE 6.67, null 8.60
+null device 
+          1 
+
+Fig3, 20 genera at FDR<0.05 on 21 cohorts
+                           genus     beta  k    fdr  conc   conc_p
+                 Aggregatibacter -0.01530 21 0.0215 15/21 0.078400
+ Peptostreptococcaceae_[XI][G-7] -0.01390 21 0.0420 14/21 0.189000
+                     Haemophilus -0.01320 21 0.0215 14/21 0.189000
+                     Peptococcus -0.01130 21 0.0290 17/21 0.007200
+                       Lautropia -0.01110 21 0.0266 13/21 0.383000
+                  Alloprevotella -0.01050 21 0.0215 19/21 0.000221
+              Peptostreptococcus -0.01010 21 0.0215 15/21 0.078400
+                   Porphyromonas -0.01000 21 0.0215 16/21 0.026600
+                      Bergeyella -0.00989 21 0.0420 17/21 0.007200
+                      Filifactor -0.00890 21 0.0215 13/21 0.383000
+             Bacteroidetes_[G-5] -0.00862 21 0.0266 17/21 0.007200
+                     Veillonella  0.00762 21 0.0420 13/21 0.383000
+                    Butyrivibrio  0.00950 21 0.0215 14/21 0.189000
+                   Desulfovibrio  0.00950 21 0.0420 15/21 0.078400
+                   Lactobacillus  0.00967 21 0.0215 15/21 0.078400
+                  Staphylococcus  0.00978 21 0.0420 14/21 0.189000
+                 Bifidobacterium  0.01020 21 0.0215 13/21 0.383000
+                         Slackia  0.01180 21 0.0420 16/21 0.026600
+                     Megasphaera  0.01230 21 0.0215 18/21 0.001490
+                     Bacteroides  0.01490 21 0.0420 15/21 0.078400
+Fig3 marks: selection-aware family-wise value from reanalysis/results/r29a_selection_aware.csv
+Fig3 marks: 1 genus marked, which is the family-wise test by design
+Fig3 mark source: selection-aware, family-wise
+null device 
+          1 
+
+Fig4a null: n 200, mean -0.001, sd 0.041, max +0.123
+Fig4b regions: V1-V2 0.154 (n=227) | V3-V4 0.333 (n=356) | V4 0.254 (n=272)
+Fig4c: 90 genera, 38 above the line, per-subsample ratio 0.937 [0.740, 1.264]
+null device 
+          1 
+
+Fig5a: cor(age_sd, r) = 0.325 over 16 cohorts
+Fig5b: difference 0.128 with bootstrap interval -0.032 to 0.250 from reanalysis/results/r29c_range_restriction.csv
+Fig5b: pooled observed 0.095, expected 0.223, below line 8 of 11
+null device 
+          1 
+wrote sample_region_layout.csv: 993 rows, 4 regions, 4 layouts
+grade counts: curated 794 A / 301 B, analysed 698 A / 295 B
+
+Table 1: 31 studies, 993 samples, 16 serving as test folds
+       cohort_id   n age_median age_min age_max        amplicon_region
+        LEE17_CN 127       51.0    24.0    90.0                     V4
+     JAPAN_17623 108       34.0    27.0    49.0                  V1-V2
+       USA_74379  91       59.3    28.0    88.0                  V1-V3
+ NETHERLAN_46654  73       26.0    21.0    78.0                  V3-V4
+ SOUTHKORE_13236  65       61.0    48.0    87.0                  V3-V4
+       USA_39492  47       33.3    18.0    72.8                  V1-V3
+    RELVAS_SPAIN  45       44.0    26.0    72.0 V1-V2 (28); V3-V4 (17)
+     CHINA_41273  36       33.0    26.0    45.0                  V3-V4
+     SOHAIL19_QA  32       35.0    21.0    50.0                  V3-V4
+     JAPAN_10651  31       38.0    25.0    48.0                  V1-V2
+  CHAUDHARI20_IN  30       38.0    25.0    70.0                  V3-V4
+    TAIWAN_39064  27       48.0    26.0    64.0                  V3-V4
+       USA_27304  23       23.0    19.0    34.0                     V4
+  PORTUGAL_74247  22       40.0    30.0    72.0                  V1-V2
+       USA_48040  22       48.0    24.0    70.0                     V4
+   LINDHEIM16_EU  20       31.0    26.0    47.0                  V1-V2
+       TIAN17_US  20       27.5    23.0    69.0                  V3-V4
+       WANG20_CN  20       39.5    24.0    61.0                  V3-V4
+      ZHU20_CN_2  20       26.5    23.0    28.0                  V3-V4
+       CHEN18_US  18       27.0    19.0    79.0                     V4
+       WANG16_CN  18       40.5    25.0    54.0                     V4
+     INDIA_36346  16       29.0    20.0    35.0                     V4
+        ZHU20_CN  14       26.0    23.0    27.5                  V3-V4
+     HIJAZI20_EU  13       49.0    33.0    65.0                  V1-V2
+ ANTARCTIC_19274  12       32.0    24.0    55.0                     V4
+  KUMPITSCH20_EU  10       55.0    29.0    68.0                     V4
+     CHINA_43872   9       27.0    18.0    67.0                     V4
+       USA_29169   9       32.0    22.0    70.0                     V4
+       USA_30897   8       36.2    26.5    46.2                     V4
+     JAPAN_11746   5       31.0    28.0    37.0                  V1-V2
+     SPAIN_83278   2       48.0    42.0    54.0                  V3-V4
+ evidence_grade test_fold
+              A       yes
+              B       yes
+              A       yes
+              A       yes
+              A       yes
+              A       yes
+              A       yes
+              B        no
+              A       yes
+              A       yes
+              B       yes
+              A       yes
+              B        no
+              A       yes
+              B       yes
+              A       yes
+              A       yes
+              A       yes
+              B        no
+              A        no
+              A        no
+              B        no
+              B        no
+              A        no
+              B        no
+              A        no
+              A        no
+              B        no
+              A        no
+              B        no
+              A        no
+
+wrote five PDFs and Table1_corpus.csv to:
+  /Volumes/Paco_back/oral_microbiome_age/oral-age-clock/reanalysis/figures_v3

@@ -1,0 +1,66 @@
+round 30  graded-evidence sensitivity corpus
+started 2026-12-01 12:01:49
+
+building the graded-evidence corpus
+  status healthy or healthy_B with a profile and a positive age: 1186
+  of which in the published 993: 993
+  extra runs not in the 993: 193
+  runs inheriting a participant group from the audit: 1095
+  runs entering as their own participant: 91
+
+=========================================================
+GATE K, this script's pipeline on the published 993
+
+  loco MAE    here 12.505   published 12.505  ok
+  random MAE  here 9.847   published  9.847  ok
+  loco r      here 0.3165  published 0.3165  ok
+  random r    here 0.3186  published 0.3186  ok
+
+  GATE K: PASS
+
+=========================================================
+THE GRADED-EVIDENCE CORPUS
+
+PUBLISHED_993: 993 runs, 31 cohorts, 16 eligible folds
+  loco MAE sample 12.505  study 11.621  null 13.533
+  random   sample 9.847  study 9.686
+  gap      sample 2.658  study 1.935  matched 3.140 (paired P 0.0001)
+  pooled r loco 0.3165 [0.162, 0.456]  random 0.3186 [0.208, 0.421]  difference -0.0020
+
+GRADED_RAW: 1186 runs, 33 cohorts, 18 eligible folds
+  loco MAE sample 13.140  study 11.653  null 14.280
+  random   sample 9.487  study 9.721
+  gap      sample 3.654  study 1.932  matched 3.494 (paired P 0.0000)
+  pooled r loco 0.3122 [0.176, 0.437]  random 0.3265 [0.210, 0.434]  difference -0.0143
+
+GRADED_DEDUP: 1084 runs, 31 cohorts, 17 eligible folds
+  loco MAE sample 12.328  study 11.710  null 13.288
+  random   sample 9.757  study 9.746
+  gap      sample 2.571  study 1.964  matched 2.667 (paired P 0.0003)
+  pooled r loco 0.2954 [0.154, 0.425]  random 0.2883 [0.178, 0.391]  difference 0.0071
+
+        corpus runs folds mae_loco mae_rand gap_sample gap_matched r_loco
+ PUBLISHED_993  993    16    12.51    9.847      2.658       3.140 0.3165
+    GRADED_RAW 1186    18    13.14    9.487      3.654       3.494 0.3122
+  GRADED_DEDUP 1084    17    12.33    9.757      2.571       2.667 0.2954
+ r_rand r_difference
+ 0.3186    -0.002024
+ 0.3265    -0.014329
+ 0.2883     0.007069
+
+=========================================================
+WHAT THE TEXT MUST SAY
+
+  graded variants with a per-sample gap above 1.5 years: 2 of 2
+  graded variants whose correlation difference stays inside 0.06: 2 of 2
+
+  THE UNDOCUMENTED STEP IS IMMATERIAL. Methods state that 91 runs were
+  removed at analysis-set assembly, that no script in the repository
+  records the rule, and that the whole analysis repeated on the full
+  graded-evidence corpus gives a gap of 2.571 to 3.654 years and a
+  correlation difference of -0.0143 to 0.0071, so no claim depends on it.
+  That is a stronger position than the paper has now, because it
+  replaces a silent step with a tested one.
+
+elapsed 0.3 minutes
+wrote revision30_summary.txt and r30_graded_corpus.csv

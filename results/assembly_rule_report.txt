@@ -1,0 +1,316 @@
+assembly rule and grade-A basis
+started 2026-12-01 11:34:30
+
+=========================================================
+1. SCRIPTS THAT MENTION THE ANALYSIS SET
+
+searching 277 script files
+
+  ./revision_round18.R
+      line   102: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./revision_round19.R
+      line   106: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./revision_round20.R
+      line    89: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./revision_round21.R
+      line   117: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/export_s1_rebuild_inputs.R
+      line    50: CURF <- "reanalysis/data/analysis_set_triad_excluded_AB.tsv"
+
+  ./scripts/find_assembly_rule.R
+      line    16: # reanalysis/data/analysis_set_triad_excluded_AB.tsv. This finds it.
+      line    46: CURF <- "reanalysis/data/analysis_set_triad_excluded_AB.tsv"
+      line    63: k <- grep("analysis_set_triad", L)
+      ---- write calls within 12 lines of a mention ----
+      line    69: w <- grep("write\\.(table|csv|delim)|writeLines|fwrite|saveRDS", L)
+
+  ./scripts/fix_fig1_and_grades_v2.R
+      line    49: a0  <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/fix_fig1_and_grades.R
+      line    49: a0  <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/make_figures_v2.R
+      line    45: a0  <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv",
+
+  ./scripts/make_figures_v3.R
+      line    47: a0  <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv",
+
+  ./scripts/make_figures.R
+      line    45: a0  <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv",
+
+  ./scripts/revision_round10.R
+      line    82: "reanalysis/data/analysis_set_triad_excluded_AB.tsv")
+
+  ./scripts/revision_round11.R
+      line    79: d0 <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round12.R
+      line    67: cur <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round13.R
+      line   102: D_CUR  <- load_set("reanalysis/data/analysis_set_triad_excluded_AB.tsv")
+
+  ./scripts/revision_round14.R
+      line    70: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round14b.R
+      line    51: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round15.R
+      line    67: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round16.R
+      line   106: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round17.R
+      line   124: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round22.R
+      line    63: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round23.R
+      line    94: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round24a.R
+      line    93: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round24b.R
+      line    93: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round24c.R
+      line   111: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round25.R
+      line    87: CU <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round5.R
+      line    65: D_CUR <- load_set("reanalysis/data/analysis_set_triad_excluded_AB.tsv")
+
+  ./scripts/revision_round6.R
+      line    44: d0 <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv",
+
+  ./scripts/revision_round7.R
+      line   109: P  <- prep(load_set("reanalysis/data/analysis_set_triad_excluded_AB.tsv"))
+
+  ./scripts/revision_round8.R
+      line    68: d0 <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/revision_round9.R
+      line    74: d0 <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv", stringsAsFactors = FALSE)
+
+  ./scripts/step10_confirmations.R
+      line    41: d0 <- read.delim("reanalysis/data/analysis_set_triad_excluded_AB.tsv",
+
+  ./scripts/step6_definitive_age.R
+      line   204: f_strict <- "reanalysis/data/analysis_set_triad_excluded_A.tsv"
+
+  ./scripts/step7_meta_signature.R
+      line    82: A_noTRIAD    = load_set("reanalysis/data/analysis_set_triad_excluded_A.tsv"),
+      line    83: AB_noTRIAD   = load_set("reanalysis/data/analysis_set_triad_excluded_AB.tsv"),
+      line    84: A_withTRIAD  = load_set("reanalysis/data/analysis_set_triad_all_A.tsv"),
+      line    85: AB_withTRIAD = load_set("reanalysis/data/analysis_set_triad_all_AB.tsv"))
+
+  ./scripts/step8_final_tests.R
+      line    67: D_CUR  <- load_set("reanalysis/data/analysis_set_triad_excluded_AB.tsv")
+      line    68: D_CURT <- load_set("reanalysis/data/analysis_set_triad_all_AB.tsv")
+
+  ./scripts/step9_referee_pack.R
+      line    56: D_CUR  <- load_set("reanalysis/data/analysis_set_triad_excluded_AB.tsv")
+      line   172: say("   Check that reanalysis/data/analysis_set_triad_excluded_AB.tsv is present\n")
+
+
+=========================================================
+2. GRADE-A BASIS WITHIN THE CURATED 1,095
+
+status healthy (grade A) in the 1,095: 794
+status healthy_B           in the 1,095: 301
+
+health_evidence among the grade A, by count:
+    141  sample_title=Control
+    127  health_status_raw=Oral Neoplasm (Healthy Control)
+     73  condition=healthy
+     60  host_disease=CON
+     50  source label, not verifiable from the deposited record
+     47  perio__index=No dentate=Yes
+     32  experimental_factor=Control
+     31  host_disease=Control
+     20  disorder=healthy
+     20  tissue=HC saliva
+     18  Diseased=n
+     18  host_disease=healthy
+     17  Global_Grade_0
+     13  host_disease=healthy control
+      8  Study_HIVStatus=HIVneg
+      2  Group=non-SS Periodontal.DX=0
+      1  alias=H_15
+      1  alias=H_16
+      1  alias=H_17
+      1  alias=H_18
+      1  alias=H_19
+      1  alias=H_20
+      1  alias=H_21
+      1  alias=H_23
+      1  alias=H_24
+      1  alias=H_25
+      1  alias=HC001
+      1  alias=HC002
+      1  alias=HC003
+      1  alias=HC004
+      1  alias=HC005
+      1  alias=HC006
+      1  alias=HC007
+      1  alias=HC008
+      1  alias=HC009
+      1  alias=HC010
+      1  alias=HC011
+      1  alias=HC012
+      1  alias=HC013
+      1  alias=HC014
+      1  alias=HC015
+      1  alias=HC016
+      1  alias=HC017
+      1  alias=HC018
+      1  alias=HC019
+      1  alias=HC020
+      1  alias=Normal-132
+      1  alias=Normal-136
+      1  alias=Normal-193
+      1  alias=Normal-219
+      1  alias=Normal-251
+      1  alias=Normal-252
+      1  alias=Normal-284
+      1  alias=Normal-307
+      1  alias=Normal-315
+      1  alias=Normal-330
+      1  alias=Normal-335
+      1  alias=Normal-378
+      1  alias=Normal-381
+      1  alias=Normal-412
+      1  alias=Normal-427
+      1  alias=Normal-485
+      1  alias=Normal-487
+      1  alias=Normal-550
+      1  alias=Normal-682
+      1  alias=Normal-724
+      1  alias=Normal-728
+      1  alias=Normal-729
+      1  alias=Normal-739
+      1  alias=Normal-770
+      1  alias=Normal-788
+      1  alias=Normal-813
+      1  alias=Normal-818
+      1  isolate=C001
+      1  isolate=C003
+      1  isolate=C004
+      1  isolate=C005
+      1  isolate=C007
+      1  isolate=C008
+      1  isolate=C009
+      1  isolate=C011
+      1  isolate=C012
+      1  isolate=C014
+      1  isolate=C015
+      1  isolate=C016
+      1  isolate=C017
+      1  isolate=C018
+      1  isolate=C019
+      1  isolate=C020
+      1  isolate=C021
+      1  isolate=C022
+      1  isolate=C024
+      1  isolate=C025
+      1  isolate=RC-HD1 (healthy-donor arm)
+      1  isolate=RC-HD10 (healthy-donor arm)
+      1  isolate=RC-HD11 (healthy-donor arm)
+      1  isolate=RC-HD2 (healthy-donor arm)
+      1  isolate=RC-HD4 (healthy-donor arm)
+      1  isolate=RC-HD5 (healthy-donor arm)
+      1  isolate=RC-HD6 (healthy-donor arm)
+      1  isolate=RC-HD7 (healthy-donor arm)
+      1  isolate=RC-HD8 (healthy-donor arm)
+      1  sample name=S-AKO01
+      1  sample name=S-AKO02
+      1  sample name=S-AKO04
+      1  sample name=S-AKO06
+      1  sample name=S-AKO07
+      1  sample name=S-AKO08
+      1  sample name=S-AKO09
+      1  sample name=S-AKO10
+      1  sample name=S-AKO11
+      1  sample name=S-AKO12
+      1  sample name=S-AKO13
+      1  sample name=S-AKO14
+      1  sample name=S-AKO15
+      1  sample name=S-AKO16
+      1  sample name=S-AKO17
+      1  sample name=S-AKO18
+      1  sample name=S-AKO19
+      1  sample name=S-AKO21
+      1  sample name=S-AKO23
+      1  sample name=S-AKO24
+      1  sample name=S-AKO25
+      1  sample name=S-AKO26
+      1  sample name=S-AKO28
+      1  sample name=S-AKO29
+      1  sample name=S-AKO30
+      1  sample name=S-BANK01
+      1  sample name=S-BANK04
+      1  sample name=S-BANK05
+      1  sample name=S-BANK06
+      1  sample name=S-BANK07
+      1  sample name=S-BANK08
+
+the source-publication class, by cohort:
+  rows matching /source (label|publication)|not verifiable|not recoverable/: 50
+    PORTUGAL_74247     22
+    SPAIN_74796        28
+  TOTAL 50
+
+  reading: 50 means the manuscript is right and Table 1's per-study
+  field over-applies the description to the merged cohort. 67 means the
+  manuscript's 495 / 249 / 50 breakdown has to be recomputed.
+
+=========================================================
+3. THE 91, BY COHORT, REMOVED AGAINST KEPT
+
+ANTARCTIC_19274: 23 removed, 12 kept
+   removed: SRR6312002 SRR6312006 SRR6312007 SRR6312009 SRR6312011 SRR6312012 SRR6312013 SRR6312014 SRR6312015 SRR6312016 SRR6312017 SRR6312018
+   kept   : SRR6311992 SRR6311993 SRR6311994 SRR6311995 SRR6311996 SRR6311997 SRR6311998 SRR6311999 SRR6312000 SRR6312004 SRR6312005 SRR6312010
+   ages removed: n 23, unique 10, range 24 to 55
+   ages kept   : n 12, unique 10, range 24 to 55
+   distinct ages across removed and kept combined: 10; kept: 12  
+
+JAPAN_17623: 32 removed, 108 kept
+   removed: DRR534316 DRR534318 DRR534321 DRR534323 DRR534326 DRR534328 DRR534343 DRR534345 DRR534354 DRR534356 DRR534362 DRR534364
+   kept   : DRR534315 DRR534317 DRR534320 DRR534322 DRR534325 DRR534327 DRR534330 DRR534331 DRR534333 DRR534334 DRR534336 DRR534337
+   ages removed: n 32, unique 12, range 31 to 42
+   ages kept   : n 108, unique 20, range 27 to 49
+   distinct ages across removed and kept combined: 20; kept: 108  
+
+USA_27304: 2 removed, 23 kept
+   removed: ERR2640529 ERR2640541
+   kept   : ERR2640324 ERR2640329 ERR2640413 ERR2640422 ERR2640424 ERR2640434 ERR2640440 ERR2640449 ERR2640456 ERR2640462 ERR2640464 ERR2640468
+   ages removed: n 2, unique 2, range 26 to 28
+   ages kept   : n 23, unique 12, range 19 to 34
+   distinct ages across removed and kept combined: 12; kept: 23  
+
+USA_48040: 34 removed, 22 kept
+   removed: ERR7013440 ERR7013442 ERR7013444 ERR7013446 ERR7013448 ERR7013450 ERR7013452 ERR7013454 ERR7013456 ERR7013458 ERR7013460 ERR7013461
+   kept   : ERR7013439 ERR7013441 ERR7013443 ERR7013445 ERR7013447 ERR7013449 ERR7013451 ERR7013453 ERR7013455 ERR7013457 ERR7013459 ERR7013463
+   ages removed: n 34, unique 15, range 24 to 70
+   ages kept   : n 22, unique 15, range 24 to 70
+   distinct ages across removed and kept combined: 15; kept: 22  
+
+GATE: if in every cohort the kept count equals the number of distinct ages
+across removed and kept, the rule was a one-run-per-participant collapse
+keyed on age, and Figure 1's bar is a repeated-sampling removal, not an
+age or feature removal. If not, the writer found in section 1 has to be
+read directly.
+
+elapsed 0.24 minutes
+wrote assembly_rule_report.txt

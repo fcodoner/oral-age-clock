@@ -1,0 +1,86 @@
+round 29c  range-restriction bootstrap
+started 2026-12-01 09:03:18
+corpus PDEDUP, 993 runs, 31 cohorts
+
+observed pass, folds-first with a minimum of 20 restricted samples
+  folds on the unrestricted corpus: 16; present after restriction: 16
+    CHAUDHARI20_IN       restricted n =  25, full n =  30
+    JAPAN_10651          restricted n =  28, full n =  31
+    JAPAN_17623          restricted n =  99, full n = 108
+    LEE17_CN             restricted n = 109, full n = 127
+    LINDHEIM16_EU        restricted n =  12, full n =  20
+    NETHERLAN_46654      restricted n =  17, full n =  73
+    PORTUGAL_74247       restricted n =  21, full n =  22
+    RELVAS_SPAIN         restricted n =  43, full n =  45
+    SOHAIL19_QA          restricted n =  26, full n =  32
+    SOUTHKORE_13236      restricted n =  48, full n =  65
+    TAIWAN_39064         restricted n =  25, full n =  27
+    TIAN17_US            restricted n =   8, full n =  20
+    USA_39492            restricted n =  25, full n =  47
+    USA_48040            restricted n =  15, full n =  22
+    USA_74379            restricted n =  69, full n =  91
+    WANG20_CN            restricted n =  14, full n =  20
+  studies with predictions: 16
+
+per study:
+          cohort n30 nfull   r_obs r_full     u   r_exp
+  CHAUDHARI20_IN  25    30  0.2301  0.393 0.940  0.3724
+     JAPAN_10651  28    31  0.0289 -0.288 0.855 -0.2491
+     JAPAN_17623  99   108  0.0289  0.152 0.934  0.1421
+        LEE17_CN 109   127  0.0460  0.198 0.767  0.1530
+  PORTUGAL_74247  21    22 -0.2345  0.217 0.739  0.1617
+    RELVAS_SPAIN  43    45  0.1093  0.512 0.834  0.4454
+     SOHAIL19_QA  26    32 -0.1048  0.217 0.741  0.1626
+ SOUTHKORE_13236  48    65  0.3527  0.754 0.527  0.5176
+    TAIWAN_39064  25    27  0.4987  0.454 0.821  0.3855
+       USA_39492  25    47  0.1146  0.540 0.769  0.4424
+       USA_74379  69    91  0.0103 -0.104 0.811 -0.0847
+
+  pooled observed  0.0945 [-0.009, 0.196] over 11 studies
+  pooled expected  0.2226
+  expected minus observed  0.1281
+
+  GATE I, against the published pair (0.095 observed, 0.223 expected)
+    observed  here 0.0945, published 0.095, difference -0.0005
+    expected  here 0.2226, published 0.223, difference -0.0004
+    GATE I: PASS
+
+bootstrap, 10000 replicates, models held fixed
+    2000 of 10000, elapsed 0.3 min
+    4000 of 10000, elapsed 0.4 min
+    6000 of 10000, elapsed 0.5 min
+    8000 of 10000, elapsed 0.6 min
+    10000 of 10000, elapsed 0.7 min
+
+PRIMARY, two-level bootstrap (studies, then participants)
+  usable replicates          10000 of 10000
+  expected minus observed    point 0.1281
+  bootstrap median           0.1120
+  95% interval               -0.0320 to 0.2503
+  interquartile              0.0631 to 0.1588
+  replicates at or below 0   608 of 10000 (6.1%)
+  reading: the interval CONTAINS zero; the reversal is not supported and the comparison is uninformative at this precision
+
+SECONDARY, between-study resampling only
+  usable replicates          10000 of 10000
+  expected minus observed    point 0.1281
+  bootstrap median           0.1240
+  95% interval               0.0155 to 0.2167
+  interquartile              0.0885 to 0.1569
+  replicates at or below 0   132 of 10000 (1.3%)
+  reading: the interval lies above zero; the fall exceeds range restriction and the sentence stands
+
+=========================================================
+WHAT THE TEXT MUST SAY
+
+  Withdraw the reversal, and do not restore the earlier claim either.
+  The text becomes: within ages 30 to 70 the pooled within-cohort
+  correlation was 0.095, and a range-restriction benchmark of 0.223
+  cannot be distinguished from it at the available precision, so the
+  comparison does not establish whether the fall exceeds restriction.
+  Figure 5b carries the interval. The Discussion sentence asserting
+  that the signal is carried by the youngest and oldest participants
+  goes with it.
+
+elapsed 0.7 minutes
+wrote revision29c_summary.txt and r29c_range_restriction.csv

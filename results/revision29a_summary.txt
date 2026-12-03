@@ -1,0 +1,132 @@
+round 29a  selection-aware directional reproducibility
+started 2026-12-01 08:52:51
+corpus PDEDUP, 993 runs, 31 cohorts
+studies contributing an estimate: 21; genera on the fixed filter: 120
+
+observed pass
+  genera at a false discovery rate below 5%: 20
+  top 20 by meta P, mean concordance 15.15, maximum 19
+  most concordant genus: Alloprevotella at 19
+
+  GATE H, against round 26
+    selected genera   round 26 20   here 20
+    most concordant   round 26 Alloprevotella at 19   here Alloprevotella at 19
+    mean concordance  round 26 15.15   here 15.15
+    GATE H: PASS
+
+selection-aware null, 2000 permutations of age within study
+  each permutation re-runs slopes, pooling, BH selection and concordance
+    100 of 2000, elapsed 0.1 min
+    200 of 2000, elapsed 0.4 min
+    300 of 2000, elapsed 0.5 min
+    400 of 2000, elapsed 0.5 min
+    500 of 2000, elapsed 0.6 min
+    600 of 2000, elapsed 0.7 min
+    700 of 2000, elapsed 0.8 min
+    800 of 2000, elapsed 0.9 min
+    900 of 2000, elapsed 1.0 min
+    1000 of 2000, elapsed 1.1 min
+    1100 of 2000, elapsed 1.2 min
+    1200 of 2000, elapsed 1.2 min
+    1300 of 2000, elapsed 1.3 min
+    1400 of 2000, elapsed 1.5 min
+    1500 of 2000, elapsed 1.6 min
+    1600 of 2000, elapsed 1.7 min
+    1700 of 2000, elapsed 1.8 min
+    1800 of 2000, elapsed 1.9 min
+    1900 of 2000, elapsed 2.0 min
+    2000 of 2000, elapsed 2.1 min
+
+=========================================================
+STATISTIC 1, mean concordance across the top 20 genera
+
+  observed              15.15 of 21 studies
+  null mean             13.48
+  null median           13.45
+  null 95th percentile  14.35
+  null maximum          15.30
+  selection-aware P     0.0015
+  reading: the aggregate directional claim survives selection and keeps its P value
+
+=========================================================
+STATISTIC 2, largest concordance among the top 20, family-wise
+
+  observed              19 of 21 (Alloprevotella)
+  null mean             16.54
+  null median           16.00
+  null 95th percentile  18.00
+  null maximum          20
+  selection-aware P     0.0185
+  reading: the leading genus keeps individual support once the search is in the null
+
+=========================================================
+STATISTIC 3, calibration of the selection step itself
+
+  observed genera at q < 0.05        20 of 120
+  null mean number selected          0.06
+  null median                        0
+  null 95th percentile               0
+  null maximum                       6
+  permutations selecting none        1911 of 2000
+  permutations selecting 20 or more  0 of 2000
+  selection-aware P for the count    0.0005
+  reading: the association count is not an artifact of between-genus dependence
+
+  secondary, conditional on at least one selection under the null:
+    permutations with a selected set   89 of 2000
+    their mean concordance, mean      15.99
+    their mean concordance, 95th      18.00
+    conditional P                     0.7111
+
+                           genus     beta q_association concordant of
+                  Alloprevotella -0.01046        0.0215         19 21
+                     Megasphaera  0.01234        0.0215         18 21
+             Bacteroidetes_[G-5] -0.00862        0.0266         17 21
+                     Peptococcus -0.01130        0.0290         17 21
+                      Bergeyella -0.00989        0.0420         17 21
+                   Porphyromonas -0.01003        0.0215         16 21
+                         Slackia  0.01175        0.0420         16 21
+              Peptostreptococcus -0.01010        0.0215         15 21
+                   Lactobacillus  0.00967        0.0215         15 21
+                 Aggregatibacter -0.01527        0.0215         15 21
+                   Desulfovibrio  0.00950        0.0420         15 21
+                     Bacteroides  0.01488        0.0420         15 21
+                     Haemophilus -0.01319        0.0215         14 21
+                    Butyrivibrio  0.00950        0.0215         14 21
+                  Staphylococcus  0.00978        0.0420         14 21
+ Peptostreptococcaceae_[XI][G-7] -0.01390        0.0420         14 21
+                      Filifactor -0.00890        0.0215         13 21
+                 Bifidobacterium  0.01018        0.0215         13 21
+                       Lautropia -0.01112        0.0266         13 21
+                     Veillonella  0.00762        0.0420         13 21
+ selection_aware_P_familywise
+                       0.0185
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+                           NA
+
+=========================================================
+WHAT THE TEXT MUST SAY
+
+  aggregate directional claim   keep, selection-aware P = 0.0015
+  leading genus named           keep Alloprevotella, family-wise P = 0.0185
+  association count             keep as reported
+
+elapsed 2.1 minutes
+wrote revision29a_summary.txt and r29a_selection_aware.csv

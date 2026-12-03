@@ -1,0 +1,103 @@
+S1 rebuild inputs, fourth version
+started 2026-12-01 11:28:15
+
+audit 4426 rows | metadata 4426 | curated 1095 | analysed 993 | genus matrix 4426
+
+status values in the audit:
+    disease                      1255
+    exclude                      1483
+    healthy                      794
+    healthy_B                    392
+    triad                        470
+    unresolved                   32
+
+healthy_A + healthy_B            392
+of those, in the curated 1,095   301
+of those, NOT in the 1,095       91   <- the 91
+rows in the 1,095 whose status is neither healthy_A nor healthy_B: 794
+wrote 4426 rows to s1_rebuild_inputs.tsv
+
+=========================================================
+WHY THE 91 LEFT: FIRST PASS ON AGE AND FEATURES
+
+    UNEXPLAINED by age or genus profile              91
+
+=========================================================
+EVERY AUDIT FIELD FOR THOSE 91 ROWS
+
+by cohort and status:
+                 
+                  healthy_B
+  ANTARCTIC_19274        23
+  JAPAN_17623            32
+  USA_27304               2
+  USA_48040              34
+
+site, among the removed:
+    ok                                                             91
+  same field among the 301 KEPT:
+    ok                                                             301
+
+site_evidence, among the removed:
+    env_material=saliva sample_type=saliva empo_1=Host-associated  34
+    env_medium=saliva [UBERON:0001836] host_body_product=saliva en 32
+    sample_type=saliva                                             2
+    tissue=Saliva sample_type=saliva/rinse                         23
+  same field among the 301 KEPT:
+    env_material=Oral cavity sample_type=saliva/rinse              30
+    env_material=saliva sample_type=saliva empo_1=Host-associated  22
+    env_medium=saliva [UBERON:0001836] host_body_product=saliva en 108
+    env_medium=Saliva sample_type=saliva/rinse                     5
+    host_body_product=UBERON:saliva env_material=saliva sample_typ 9
+    isolation_source=missing tissue=salivary sample_type=saliva/ri 36
+    sample_type=saliva                                             23
+    tissue=saliva sample_type=saliva/rinse                         40
+    tissue=Saliva sample_type=saliva/rinse                         28
+
+condition, among the removed:
+    (blank)                                                        91
+  same field among the 301 KEPT:
+    (blank)                                                        301
+
+health_evidence, among the removed:
+    grade B evidence, excluded from the grade-A corpus             91
+  same field among the 301 KEPT:
+    grade B evidence, excluded from the grade-A corpus             301
+
+grade, among the removed:
+    B                                                              91
+  same field among the 301 KEPT:
+    B                                                              301
+
+exclusion_reason, among the removed:
+    health status not positively established                       91
+  same field among the 301 KEPT:
+    health status not positively established                       301
+
+GATE: a field whose values differ between the removed and the kept is
+the reason. If no field separates them, the analysis-set builder applied
+a rule that the audit does not record, and Figure 1's bar label and
+Supplementary Table S1 both have to say exactly that instead of
+naming a filter we cannot evidence.
+
+=========================================================
+GRADE-A BASIS COUNTS IN THE CURATED 1,095, AGAINST THE PAPER'S 495/249/50
+
+status within the 1,095:
+    healthy                      794
+    healthy_B                    301
+
+health_evidence within the 1,095, grade A only:
+
+per cohort, grade A, for the two studies Table 1 calls source-label only:
+    RELVAS21_EU        in the 1,095  17 | in the 993  17
+    SPAIN_74796        in the 1,095  28 | in the 993  28
+    PORTUGAL_74247     in the 1,095  22 | in the 993  22
+
+  reading: if the source-label class totals 50 across two studies here,
+  the manuscript is right and Table 1's field is a per-study summary that
+  must not be summed. If it totals 67, the manuscript's 50 is wrong and
+  the grade breakdown sentence has to be recomputed.
+
+elapsed 0.02 minutes
+wrote s1_rebuild_inputs.tsv and s1_rebuild_report.txt

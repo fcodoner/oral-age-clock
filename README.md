@@ -1,81 +1,123 @@
-# Oral microbiome age clock: cross-study validation of salivary 16S models
+# oral-age-clock
 
-Analysis code and derived data for the manuscript *Oral disease signatures
-transfer between studies while chronological-age prediction is attenuated:
-4,426 public salivary 16S rRNA samples*.
+Analysis code and derived results for two studies of the salivary microbiome
+built on a single curated corpus assembled from public 16S rRNA deposits.
 
-Francisco M. Codoner, Instituto de Agroquimica y Tecnologia de Alimentos (IATA-CSIC), Valencia, Spain
-ORCID [0000-0003-3671-8148](https://orcid.org/0000-0003-3671-8148)
+**Paper 1.** Cross-study validation of salivary microbiome age models.
+Submitted to *npj Biofilms and Microbiomes*.
 
-## What is here
+**Paper 2.** Cross-study transfer of salivary case-control classifiers.
+In preparation.
 
-```
-scripts/      analysis code
-features/     genus count and relative-abundance matrices, sample metadata
-results/      every object from which a reported value is taken
-figures/      the figures as submitted
-metadata/     curated per-sample and per-cohort tables
-env/          sessionInfo and external tool versions
-```
+Cite the archived release rather than this branch. Each paper's Code
+availability statement gives the version DOI that matches it.
 
-Raw sequences are **not** deposited here. All 45 BioProject accessions are
-listed in Supplementary Table S4 and are available from ENA, SRA and DDBJ.
-`features/` contains the small derived matrices, so the analyses below can be
-re-run without reprocessing the raw data.
+## Versions
 
-## Reproducing the reported values
-
-Requires R >= 4.5 with `glmnet`, `vegan`, `ranger`. From the repository root:
-
-```r
-Rscript scripts/reported_values.R      # Tables 1 and 2, most Results values
-Rscript scripts/matched_comparison.R   # LOCO vs random cross-validation
-Rscript scripts/permanova.R            # variance partition
-Rscript scripts/age_consistency_full.R # meta-analysis across cohorts
-Rscript scripts/revision_round1.R      # leakage, contaminants, disease AUC CIs
-Rscript scripts/revision_round2.R      # sex, laboratory, cohort exclusions
-Rscript scripts/revision_round3.R      # specimen type
-Rscript scripts/export_S6.R            # Supplementary Table S6
-```
-
-Fold assignments are fixed rather than drawn at random, so reported statistics
-are exactly reproducible.
-
-## Which script produces what
-
-| Script | Produces |
+| Tag | What it is |
 |---|---|
-| `reported_values.R` | Table 1, Table 2 and most Results values -> results/reported_values.rds |
-| `matched_comparison.R` | matched LOCO vs random CV comparison -> results/matched_comparison.rds |
-| `permanova.R` | variance partition (Fig. 1a) -> results/permanova.rds |
-| `age_consistency_full.R` | genus and pathway meta-analysis -> results/meta_detail.rds |
-| `revision_round1.R` | leakage, contaminant and disease-AUC sensitivity -> results/revision_round1.rds |
-| `revision_round2.R` | sex, laboratory, cohort-exclusion sensitivity (Supplementary Results 2) |
-| `revision_round3.R` | specimen-type stratification -> results/revision_round3.rds |
-| `export_S6.R` | Supplementary Table S6 -> results/S6_meta.csv |
-| `fig2.R` | Figure 1 |
-| `fig56.R` | Figure 3 and Figure 4 |
-| `figures.R` | Figure 2, Supplementary Figures 1 and 2 |
-| `run_dada2.R` | DADA2 denoising per processing group |
-| `assign_taxonomy.R` | eHOMD classification |
-| `build_genus.R` | genus-level feature construction |
-| `prep_picrust.R` | PICRUSt2 input preparation |
+| v1.0.0 | Original submission: analysis code and derived data |
+| v1.0.1 | Second-round revision analyses |
+| v1.0.2 | Second-round revision, extended |
+| v1.0.3 | **The submitted version of paper 1.** Adds revision rounds 5 to 30, the paper 2 analysis steps, the current figures and the round 26 to 30 result tables |
 
-Other scripts in `scripts/` document the data assembly, quality control and
-exploratory analyses carried out during the study; the table above is the
-canonical path from raw features to the values reported in the manuscript.
+## Layout
 
-## Notes on reproducibility
+| Folder | Contents |
+|---|---|
+| `scripts/` | Every analysis script: harvesting and curation, DADA2 processing, taxonomy, the modelling and validation rounds (`revision_round*.R`), the figure builders, and the paper 2 steps (`p2_step*.R`) |
+| `figures/` | The five main figures and Supplementary Figure S1 of the submitted paper |
+| `results/` | Result tables and objects. Two generations, see below |
+| `features/` | Genus-level count and relative-abundance tables, and the sample metadata the models read |
+| `metadata/` | Curation tables: the analysis set, the per-sample inclusion audit, cohort summaries and the partition |
+| `env/` | `sessionInfo.txt` and the external tool versions |
 
-- `features/sample_metadata.tsv` defines the healthy and disease sets, the
-  train/validate split and the cohort identifiers used throughout.
-- `results/permanova.rds` holds the variance partition read directly by
-  `fig2.R`; the figure contains no hand-entered values.
-- `results/meta_detail.rds` carries both `feature` (the 58-character label used
-  in figures) and `feature_full` (the complete MetaCyc descriptor). Use
-  `feature_full` for any lookup: truncation makes a few distinct pathways share
-  a label.
+## Two generations of results, and which is which
 
-## License
+`results/` deliberately holds both.
 
-MIT. See `LICENSE`.
+Files named `reported_values.rds`, `matched_comparison.rds`, `permanova.rds`,
+`revision_round1` to `revision_round4` and the `supp_*` and `S6` to `S8`
+tables are from the earlier rounds, up to v1.0.2. They are kept because they
+are what those versions reported.
+
+Files named `r26_` to `r30_`, `Table1_corpus.csv`, `grade_counts.csv`,
+`sample_region_layout.csv`, `figure_values.txt`, the `FigS1_panel*` tables,
+the `revision29*` and `revision30` summaries and the audit reports are the
+current generation and are what the submitted paper reports. In particular:
+
+- `r29a_selection_aware.csv` the selection-aware permutation null, in which
+  the false-discovery-rate selection is re-run inside each of 2,000
+  permutations, and the family-wise maximum concordance
+- `r29b_model_class.csv` and `r29b_per_study.csv` the model-class benchmark
+  across elastic net, random forest and gradient boosting
+- `r29c_range_restriction.csv` the two-level cluster bootstrap for the
+  Thorndike case II range-restriction comparison
+- `r30_graded_corpus.csv` the graded-evidence corpus sensitivity analysis
+- `TableS8_overlap_audit.csv` the independence audit that merges deposits
+  sharing participants and resolves repeated sampling within deposits
+- `Supplementary_Data_S1_analysed_accessions.txt` and `...S1b...` the
+  accession lists for the analysed and curated corpora
+
+`features/`, `env/` and the older `metadata/` tables are unchanged since
+v1.0.2 because the upstream processing did not change; only the modelling and
+validation downstream of them did.
+
+## Figure numbering
+
+Figures 3 and 4 were renumbered before submission so that figures are cited in
+numerical order, as the journal requires. **Figure 3 is the validation panel
+set** (permutation null, amplicon-region transfer, curation ratio) and
+**Figure 4 is the genus signature**. The figure script writes them under
+descriptive names, so `Fig3_validation.pdf` and `Fig4_signature.pdf` here
+correspond to Figures 3 and 4 of the paper.
+
+## What is not here, and where it is
+
+**Sequencing reads.** None of the raw or processed reads are in this
+repository and they are not deposited by us, because they are already public.
+Every run analysed is listed by accession in `results/`, and in the paper's
+Supplementary Data S1, S1b and S1c, so either corpus can be reconstructed
+exactly from ENA or SRA. Re-depositing other people's reads would duplicate
+the archives without adding anything.
+
+**Restricted data.** One cohort assembled during the project, referred to in
+the scripts as TRIAD, is human-subject data gathered under a separate ethics
+approval and is not published here. It is excluded from the analysis set the
+paper uses, which is why the file is named `analysis_set_triad_excluded_AB.tsv`.
+No TRIAD sample contributes to any reported result.
+
+**Manuscript drafts and review correspondence.** Deliberately not published.
+
+## One step is missing, and we say so
+
+The script that assembled the final analysis table from the inclusion audit is
+not in this repository. It was not recovered. As a result the rule by which 91
+graded samples were removed at that point cannot be reconstructed from the
+code. The paper reports this openly, lists all 91 accessions in Supplementary
+Data S1c, and bounds the effect of restoring them with the sensitivity
+analysis in `results/r30_graded_corpus.csv` rather than claiming a rule it
+cannot evidence. `results/assembly_rule_report.txt` and
+`results/assembly_hypothesis_report.txt` record the three attempts to recover
+it and why each failed.
+
+Everything downstream of that table is reproducible from what is here.
+
+## Reproducing the analysis
+
+1. Download the accessions in `results/Supplementary_Data_S1b_full_corpus_accessions.txt`
+   from ENA or SRA.
+2. Run `scripts/plan_dada2.py`, `scripts/run_dada2.R`,
+   `scripts/assign_taxonomy.R` and `scripts/build_genus.R`.
+3. Or skip steps 1 and 2 and start from `features/`, which holds the genus
+   tables those steps produce.
+4. The submitted paper's values come from `scripts/revision_round29a.R`,
+   `revision_round29b.R`, `revision_round29c.R` and `revision_round30.R`,
+   and the figures from `scripts/make_figures_v3.R`.
+
+Fold assignment and seeds are fixed, so no reported value depends on a random
+draw. Where a verdict changed between seeds, the paper says so.
+
+## Licence
+
+MIT. See `LICENSE`. `CITATION.cff` carries the machine-readable citation.

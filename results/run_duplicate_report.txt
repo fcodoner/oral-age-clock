@@ -1,0 +1,132 @@
+run-duplicate test
+started 2026-12-01 11:45:15
+audit rows with a genus profile: 4426; of those in the curated set: 1095
+genera used for the similarity test: 160
+
+=========================================================
+1. THE 91 REMOVED RUNS AGAINST THE RETAINED RUNS OF THEIR COHORT
+
+removed runs with a profile: 91
+ANTARCTIC_19274
+   removed, best match to a retained run : n 23, median 0.8076, range 0.6383 to 0.9310
+   retained, best match to another       : n 12, median 0.8043, range 0.7353 to 0.9560
+   removed whose best match shares its age: 3 of 23
+
+JAPAN_17623
+   removed, best match to a retained run : n 32, median 0.8862, range 0.8301 to 0.9256
+   retained, best match to another       : n 108, median 0.8848, range 0.7937 to 0.9327
+   removed whose best match shares its age: 3 of 32
+
+USA_27304
+   removed, best match to a retained run : n  2, median 0.8572, range 0.8120 to 0.9025
+   retained, best match to another       : n 23, median 0.9077, range 0.8733 to 0.9204
+   removed whose best match shares its age: 0 of 2
+
+USA_48040
+   removed, best match to a retained run : n 34, median 0.9438, range 0.8965 to 0.9717
+   retained, best match to another       : n 22, median 0.8985, range 0.8482 to 0.9298
+   removed whose best match shares its age: 27 of 34
+
+pooled across the four cohorts:
+   removed  median 0.8981, 10th percentile 0.7937, min 0.6383
+   retained median 0.8884, 90th percentile 0.9195, max 0.9560
+
+GATE: the two distributions overlap; the repeat-run reading is NOT established
+   note: the retained background is itself contaminated if the audit left
+   repeat runs in, which is what section 2 tests.
+
+=========================================================
+2. RESIDUAL SCREEN ON THE 993 ANALYSED PARTICIPANTS
+
+threshold from the removed set's 10th percentile: 0.7937
+analysed runs whose nearest neighbour reaches that threshold: 953 of 993
+          cohort         run     partner   best  age partner_age
+        ZHU20_CN SRR10376347 SRR10376367 0.9691 23.0        27.0
+        ZHU20_CN SRR10376367 SRR10376347 0.9691 27.0        23.0
+      ZHU20_CN_2  SRR8948091  SRR8948151 0.9669 23.0        23.0
+      ZHU20_CN_2  SRR8948151  SRR8948091 0.9669 23.0        23.0
+     SPAIN_74796 SRR16600183 SRR16600238 0.9649 47.0        48.0
+     SPAIN_74796 SRR16600238 SRR16600183 0.9649 48.0        47.0
+     RELVAS21_EU SRR11487727 SRR11487765 0.9633 40.0        39.0
+     RELVAS21_EU SRR11487765 SRR11487727 0.9633 39.0        40.0
+        ZHU20_CN SRR10376356 SRR10376358 0.9623 27.0        23.0
+        ZHU20_CN SRR10376358 SRR10376356 0.9623 23.0        27.0
+      ZHU20_CN_2  SRR8948099  SRR8948155 0.9598 28.0        28.0
+      ZHU20_CN_2  SRR8948155  SRR8948099 0.9598 28.0        28.0
+     CHINA_41273 SRR19349378 SRR19349412 0.9592 39.0        29.0
+     CHINA_41273 SRR19349412 SRR19349378 0.9592 29.0        39.0
+     RELVAS21_EU SRR11487726 SRR11487788 0.9577 39.0        38.0
+     RELVAS21_EU SRR11487788 SRR11487726 0.9577 38.0        39.0
+ ANTARCTIC_19274  SRR6311995  SRR6311998 0.9560 51.0        32.0
+ ANTARCTIC_19274  SRR6311998  SRR6311995 0.9560 32.0        51.0
+ ANTARCTIC_19274  SRR6311993  SRR6311995 0.9554 24.0        51.0
+     CHINA_41273 SRR19349384 SRR19349392 0.9553 42.0        27.0
+     CHINA_41273 SRR19349392 SRR19349384 0.9553 27.0        42.0
+     CHINA_41273 SRR19349382 SRR19349412 0.9549 44.0        29.0
+     CHINA_41273 SRR19349386 SRR19349388 0.9540 39.0        45.0
+     CHINA_41273 SRR19349388 SRR19349386 0.9540 45.0        39.0
+     CHINA_41273 SRR19349396 SRR19349398 0.9536 43.0        35.0
+     CHINA_41273 SRR19349398 SRR19349396 0.9536 35.0        43.0
+      ZHU20_CN_2  SRR8948096  SRR8948152 0.9529 25.0        25.0
+      ZHU20_CN_2  SRR8948152  SRR8948096 0.9529 25.0        25.0
+   LINDHEIM16_EU  SRR3720348  SRR3720349 0.9525 26.0        37.0
+   LINDHEIM16_EU  SRR3720349  SRR3720348 0.9525 37.0        26.0
+       USA_39492 SRR14875016 SRR14875053 0.9519 29.9        29.9
+       USA_39492 SRR14875053 SRR14875016 0.9519 29.9        29.9
+     CHINA_41273 SRR19349394 SRR19349398 0.9501 28.0        35.0
+     CHINA_41273 SRR19349377 SRR19349410 0.9500 35.0        42.0
+     CHINA_41273 SRR19349410 SRR19349377 0.9500 42.0        35.0
+     CHINA_41273 SRR19349389 SRR19349378 0.9499 27.0        39.0
+     CHINA_41273 SRR19349391 SRR19349388 0.9496 44.0        45.0
+     SPAIN_74796 SRR16600207 SRR16600218 0.9492 39.0        38.0
+     SPAIN_74796 SRR16600218 SRR16600207 0.9492 38.0        39.0
+     RELVAS21_EU SRR11487783 SRR11487726 0.9474 39.0        39.0
+
+  by cohort:
+    ANTARCTIC_19274    7
+    CHAUDHARI20_IN     30
+    CHEN18_US          18
+    CHINA_41273        36
+    CHINA_43872        6
+    HIJAZI20_EU        13
+    INDIA_36346        16
+    JAPAN_10651        27
+    JAPAN_11746        4
+    JAPAN_17623        107
+    KUMPITSCH20_EU     4
+    LEE17_CN           127
+    LINDHEIM16_EU      20
+    NETHERLAN_46654    73
+    PORTUGAL_74247     22
+    RELVAS21_EU        17
+    SOHAIL19_QA        31
+    SOUTHKORE_13236    64
+    SPAIN_74796        28
+    SPAIN_83278        2
+    TAIWAN_39064       20
+    TIAN17_US          19
+    USA_27304          23
+    USA_29169          9
+    USA_30897          8
+    USA_39492          47
+    USA_48040          22
+    USA_74379          84
+    WANG16_CN          18
+    WANG20_CN          19
+    ZHU20_CN           14
+    ZHU20_CN_2         18
+
+  of these, pairs that also share an age: 68
+
+=========================================================
+WHAT THE TEXT MUST SAY
+
+  The repeat-run reading is not established. State in Methods and in the
+  limitations that 91 runs were removed at analysis-set assembly by a
+  step not recorded in any script in the repository, and that the
+  operation is consistent with but not demonstrated to be a collapse of
+  repeat sequencing runs. A paper arguing for checkable provenance has to
+  say this plainly rather than describe the stage and leave the cause out.
+
+elapsed 0.04 minutes
+wrote run_duplicate_report.txt and r30_run_duplicates.csv
