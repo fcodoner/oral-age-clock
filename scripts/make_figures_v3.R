@@ -16,8 +16,8 @@
 #
 # Writes: reanalysis/figures_v3/Fig1_curation_cascade.pdf
 #         reanalysis/figures_v3/Fig2_dissociation.pdf
-#         reanalysis/figures_v3/Fig3_signature.pdf
-#         reanalysis/figures_v3/Fig4_validation.pdf
+#         reanalysis/figures_v3/Fig3_validation.pdf
+#         reanalysis/figures_v3/Fig4_signature.pdf
 #         reanalysis/figures_v3/Fig5_limits.pdf
 #         reanalysis/figures_v3/Table1_corpus.csv
 #         reanalysis/figures_v3/figure_values.txt   (every number drawn, for checking)
@@ -525,7 +525,7 @@ print(data.frame(genus = SIG$genus, beta = signif(SIG$beta, 3), k = SIG$k,
 
 # 21 genera clear the false discovery rate on the deduplicated corpus where 11
 # did on the full one, so the panel is taller than it was.
-pdf("reanalysis/figures_v3/Fig3_signature.pdf", width = W2, height = 185 * MM)
+pdf("reanalysis/figures_v3/Fig4_signature.pdf", width = W2, height = 185 * MM)
 # Bottom margin deepened from 3.4 to 6.2 lines so the legend clears both the
 # tick labels and the axis title; at 3.4 it printed on top of them.
 par(mar = c(6.2, 11.5, 1.8, 7.2), mgp = c(2.1, 0.5, 0), tcl = -0.25,
@@ -569,19 +569,19 @@ if (file.exists(R29F)) {
   R29 <- read.csv(R29F, stringsAsFactors = FALSE)
   SIG$mark_p <- R29$selection_aware_P_familywise[match(SIG$genus, R29$genus)]
   MARKLAB <- "selection-aware, family-wise"
-  say("Fig3 marks: selection-aware family-wise value from %s\n", R29F)
-  say("Fig3 marks: %d genus marked, which is the family-wise test by design\n",
+  say("Fig4 marks: selection-aware family-wise value from %s\n", R29F)
+  say("Fig4 marks: %d genus marked, which is the family-wise test by design\n",
       sum(is.finite(SIG$mark_p) & SIG$mark_p < 0.05))
 } else if (file.exists(R26F)) {
   R26 <- read.csv(R26F, stringsAsFactors = FALSE)
   SIG$mark_p <- R26$q_permutation[match(SIG$genus, R26$genus)]
   MARKLAB <- "calibrated q, NOT selection-aware"
-  say("Fig3 marks: WARNING, round 29a output absent; using round 26, which is\n")
+  say("Fig4 marks: WARNING, round 29a output absent; using round 26, which is\n")
   say("  anti-conservative for genera chosen after looking. Run round 29a.\n")
 } else {
   SIG$mark_p <- SIG$conc_p
   MARKLAB <- "binomial, descriptive"
-  say("Fig3 marks: WARNING, falling back to the descriptive binomial\n")
+  say("Fig4 marks: WARNING, falling back to the descriptive binomial\n")
 }
 text(xr[2] + diff(xr) * 0.06, nrow(SIG) + 1.45, "cohorts\nagreeing", adj = 0, cex = 0.68, font = 2)
 for (j in yv)
@@ -603,7 +603,7 @@ dev.off()
 # --------------------------------------------------------------------------
 # FIGURE 4  validation
 # --------------------------------------------------------------------------
-pdf("reanalysis/figures_v3/Fig4_validation.pdf", width = W2, height = 72 * MM)
+pdf("reanalysis/figures_v3/Fig3_validation.pdf", width = W2, height = 72 * MM)
 layout(matrix(1:3, nrow = 1))
 par(mar = c(3.4, 3.6, 2.2, 0.8), mgp = c(2.1, 0.5, 0), tcl = -0.25, cex.axis = 0.72,
     cex.lab = 0.78)
